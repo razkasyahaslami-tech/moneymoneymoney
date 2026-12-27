@@ -584,6 +584,154 @@ button.mp-sample{position:relative;white-space:nowrap}button.mp-sample::after{co
 .idr .mp-bgrid .mp-step{gap:4px}
 .idr .mp-bgrid .mp-step b{min-width:40px;font-size:14px}
 .mp-goals .mp-none .mp-btn{background:#fff;color:var(--ink)}
+
+/* More page */
+.mp-doc{position:absolute;left:20px;right:20px;top:64px;bottom:50px;display:flex;flex-direction:column;align-items:stretch;gap:10px;font-size:15px;line-height:1.45;overflow:auto;scrollbar-width:none}
+.mp-doc p{margin:0 0 auto;max-width:46ch}
+.mp-doc .mp-wbtn,.mp-doc .mp-btn{position:static;width:100%;justify-content:center;min-height:46px;flex:none}
+.mp-doc .mp-btnrow{display:flex;gap:10px;flex-wrap:wrap;flex:none}
+.mp-doc .mp-btnrow>*{flex:1 1 180px;width:auto}
+.mp-gbtn{min-height:46px;flex:none;border-radius:99px;border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.14);color:#fff;font:inherit;font-weight:650;padding:0 18px;cursor:pointer}
+@media (hover:hover){.mp-gbtn:hover{background:rgba(255,255,255,.26);box-shadow:0 0 18px -4px rgba(255,255,255,.6)}}
+
+.mp-doc{overflow:visible}
+.mp-field textarea{border-radius:13px;border:1.5px solid #d9d5ea;background:#fff;padding:10px 13px;font:inherit;font-size:16px;color:var(--ink);width:100%;resize:vertical}
+.mp-pill{flex:none;height:34px;min-width:58px;padding:0 13px;border-radius:99px;border:0;background:rgba(70,60,120,.09);font:inherit;font-size:13.5px;font-weight:650;color:var(--ink);cursor:pointer;position:relative}
+.mp-pill::after{content:'';position:absolute;inset:-5px -2px}
+.mp-pill.on{background:#1b1846;color:#fff}
+.mp-owed li>b{width:auto;min-width:70px}
+@media (hover:hover){.mp-pill:hover{box-shadow:0 6px 16px -8px rgba(60,40,140,.6)}.mp-pill:not(.on):hover{background:#e4e0f6}}
+@media (max-width:599px){
+.mp-pays.mp-owed li .mp-name{flex:1 1 calc(100% - 56px)}
+.mp-owed li>b{margin:0 auto 0 44px}
+.mp-pill{height:44px}
+}
+.mp-receipt{display:block;width:100%;border-radius:16px;margin-top:4px}
+
+/* ---------- dark mode: same colour cards with a glow, on a night page ---------- */
+:root[data-theme=dark]{--ink:#f1efff;--muted:#bcb8dd;--accent:#aab8ff;--glass:rgba(40,33,82,.62);--line:rgba(255,255,255,.1);--shadow:0 20px 50px -20px rgba(0,0,0,.6);color-scheme:dark}
+html[data-theme=dark]{background:#141033}
+[data-theme=dark] .mp-bg{background:linear-gradient(128deg,#0d1b36 0%,#14163d 30%,#1d1546 58%,#2b1440 80%,#3a1a2e 100%)}
+[data-theme=dark] .mp-bg i:nth-child(1){opacity:.22}
+[data-theme=dark] .mp-bg i:nth-child(2){opacity:.14}
+[data-theme=dark] .mp-bg i:nth-child(3){opacity:.2}
+[data-theme=dark] .mp-bg i:nth-child(4){opacity:.05}
+[data-theme=dark] .mp-rail{background:rgba(34,28,72,.8)}
+[data-theme=dark] .mp-nav button,[data-theme=dark] .mp-railfoot button,[data-theme=dark] .mp-dateline,[data-theme=dark] .mp-tick,[data-theme=dark] .mp-stats,[data-theme=dark] .mp-clock,[data-theme=dark] .mp-sample,[data-theme=dark] button.mp-sample{color:var(--muted)}
+[data-theme=dark] .mp-nav button[aria-current=page]{background:rgba(255,255,255,.14);color:#fff}
+[data-theme=dark] .mp-clock,[data-theme=dark] button.mp-sample{background:rgba(255,255,255,.08)}
+[data-theme=dark] .mp-dots button{background:rgba(255,255,255,.25)}
+[data-theme=dark] .mp-dots button[aria-pressed=true]{background:#fff}
+[data-theme=dark] .mp-quick{background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.2)}
+[data-theme=dark] .mp-quick input::placeholder{color:#b5b1d6}
+[data-theme=dark] .mp-quick:focus-within{box-shadow:0 0 0 2px #aab8ff}
+[data-theme=dark] .mp-dark{box-shadow:0 0 0 1px rgba(160,130,255,.14),0 18px 60px -18px rgba(130,90,255,.55);border-color:rgba(255,255,255,.2)}
+[data-theme=dark] .mp-btn{background:#f1efff;color:#17143a}
+[data-theme=dark] .mp-quad .mp-dark .mp-btn:not(:disabled),[data-theme=dark] .mp-dark .mp-none .mp-btn{background:#fff;color:#14123a}
+[data-theme=dark] .mp-bill.next,[data-theme=dark] .mp-wbtn,[data-theme=dark] .mp-white,[data-theme=dark] .mp-float,[data-theme=dark] .mp-tip:not(.dk),[data-theme=dark] .mp-wallets,[data-theme=dark] .mp-goals .mp-none .mp-btn,[data-theme=dark] .mp-catrow button[aria-pressed=true],[data-theme=dark] .mp-seg button[aria-pressed=true]{--ink:#14123a;--muted:#4d4b6d;color:#14123a}
+[data-theme=dark] .mp-pop,[data-theme=dark] .mp-panel{background:#211b48;border:1px solid rgba(255,255,255,.14)}
+[data-theme=dark] .mp-acts{background:#211b48}
+[data-theme=dark] .mp-field input,[data-theme=dark] .mp-field select,[data-theme=dark] .mp-field textarea{background:#171238;border-color:#4a4280;color:var(--ink)}
+[data-theme=dark] .mp-field [aria-invalid=true]{background:#3a1430;border-color:#ff7aa2}
+[data-theme=dark] .mp-field .err,[data-theme=dark] .mp-alt.danger,[data-theme=dark] .mp-prev .err,[data-theme=dark] .bad{color:#ff9bb8}
+[data-theme=dark] .mp-x,[data-theme=dark] .mp-alt{background:rgba(255,255,255,.1)}
+[data-theme=dark] .mp-chip{background:color-mix(in srgb,var(--c) 26%,#211b48)}
+[data-theme=dark] .mp-chip[aria-pressed=true]{background:#f1efff;color:#17143a}
+[data-theme=dark] .mp-chip[aria-pressed=true] svg{color:#17143a}
+[data-theme=dark] .mp-light .mp-badge.mp-grey,[data-theme=dark] .mp-grey,[data-theme=dark] .mp-light .mp-round,[data-theme=dark] .mp-step button,[data-theme=dark] .mp-search,[data-theme=dark] .mp-pays select,[data-theme=dark] .mp-fixed,[data-theme=dark] .mp-headacts select,[data-theme=dark] .mp-pill{background:rgba(255,255,255,.1);color:var(--ink)}
+[data-theme=dark] .mp-pays select option,[data-theme=dark] .mp-headacts select option{background:#211b48}
+[data-theme=dark] .mp-pill.on{background:#f1efff;color:#17143a}
+[data-theme=dark] .mp-bar,[data-theme=dark] .mp-pbar{background:rgba(255,255,255,.14)}
+[data-theme=dark] .mp-cells i{background:rgba(255,255,255,.12)}
+[data-theme=dark] .mp-bgrid li,[data-theme=dark] .mp-rows2 li,[data-theme=dark] .mp-pays li,[data-theme=dark] .mp-gh,[data-theme=dark] .mp-row{border-color:rgba(255,255,255,.1)}
+[data-theme=dark] .mp-table tr.on td{background:#f1efff;color:#17143a}
+[data-theme=dark] .mp-legend li.on{background:rgba(255,255,255,.14);box-shadow:0 0 0 4px rgba(255,255,255,.14)}
+[data-theme=dark] .mp-toast{background:#f1efff;color:#17143a}
+[data-theme=dark] .mp-toast button{background:rgba(20,16,44,.12);color:#17143a}
+[data-theme=dark] .mp-squares i.on,[data-theme=dark] .mp-pills i.on{box-shadow:0 0 10px rgba(255,255,255,.45)}
+@media (max-width:599px){[data-theme=dark] .mp-rail{background:rgba(30,24,66,.97)}}
+@media (hover:hover){
+[data-theme=dark] .mp-light:hover{box-shadow:0 26px 56px -20px rgba(130,100,255,.5),0 0 0 1px rgba(255,255,255,.18)}
+[data-theme=dark] .mp-railfoot button:hover,[data-theme=dark] .mp-step button:hover,[data-theme=dark] .mp-alt:hover,[data-theme=dark] .mp-x:hover,[data-theme=dark] .mp-light .mp-round:hover,[data-theme=dark] .mp-pill:not(.on):hover,[data-theme=dark] .mp-pays select:hover,[data-theme=dark] .mp-headacts select:hover,[data-theme=dark] .mp-more button:hover{background:rgba(255,255,255,.2)}
+}
+.mp-two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.idr .mp-two{gap:18px}
+@media (max-width:599px){.mp-two,.idr .mp-two{grid-template-columns:minmax(0,1fr)}}
+@media (hover:hover){
+[data-theme=dark] .mp-dark:hover{box-shadow:0 0 0 1px rgba(190,170,255,.4),0 24px 66px -16px rgba(150,110,255,.85),0 0 34px -6px rgba(170,140,255,.65)}
+[data-theme=dark] .mp-nav button:not([aria-current=page]):hover{background:rgba(255,255,255,.12);box-shadow:0 8px 20px -10px rgba(160,130,255,.7)}
+}
+.idr .mp-two{left:16px;right:16px;gap:12px}
+.idr .mp-two li{gap:8px}
+
+/* goal picture chooser */
+.mp-defs{position:absolute;width:0;height:0;overflow:hidden}
+.mp-arts{display:grid;grid-template-columns:repeat(auto-fill,minmax(50px,1fr));gap:8px;max-height:238px;overflow-y:auto;padding:4px;margin:0 -4px}
+.mp-arts button{aspect-ratio:1;width:100%;min-height:46px;border-radius:15px;overflow:hidden;padding:0;position:relative;outline-offset:-2px}
+.mp-arts svg{width:100%;height:100%;display:block}
+.mp-arts button[aria-checked=true]{box-shadow:0 0 0 3px var(--btn)}
+.mp-arts button[aria-checked=true]::after{content:'';position:absolute;inset:0;border-radius:inherit;border:2.5px solid #fff}
+.mp-arts .mp-own-photo:not(:has(image)){display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;border:1.5px dashed #8a86b4;color:var(--ink);font-size:11px;font-weight:650}
+@media (hover:hover){.mp-arts button:hover{filter:brightness(1.12);box-shadow:0 6px 16px -6px rgba(80,50,180,.7)}}
+.mp-arts .mp-own-photo svg.mp-i{width:18px;height:18px}
+
+/* ---------- wallets ---------- */
+.mp-money{border-radius:28px;padding:18px 16px 14px;position:relative;scroll-margin:20px}
+.mp-money .mp-h{flex-wrap:wrap}
+.mp-money .mp-h small{margin-left:auto;font-weight:700;font-variant-numeric:tabular-nums}
+.mp-wgroup h3{display:flex;justify-content:space-between;gap:10px;font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--muted);margin:12px 4px 2px}
+.mp-wgroup h3 span{text-transform:uppercase}
+.mp-wgroup h3 b{letter-spacing:0;font-variant-numeric:tabular-nums}
+.mp-wgroup ul{list-style:none;margin:0;padding:0}
+.mp-wrow{display:flex;align-items:center;gap:11px;width:100%;min-height:50px;padding:4px 6px;border-radius:15px;text-align:left;cursor:pointer}
+.mp-wrow span{flex:1;min-width:0;font-weight:650;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mp-wrow b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.mp-wrow b.neg{color:#a3123f}
+.mp-wrow:hover{background:rgba(255,255,255,.75);box-shadow:0 8px 20px -10px rgba(50,35,130,.45)}
+.mp-wtile{flex:none;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--w);color:#fff;font-style:normal;font-weight:800;font-size:11.5px;letter-spacing:.02em}
+.mp-wacts{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:11px}
+.mp-wacts button{min-height:44px;border-radius:99px;display:flex;align-items:center;justify-content:center;gap:7px;font-weight:650;font-size:14px;background:rgba(255,255,255,.7);border:1px solid var(--line);cursor:pointer}
+.mp-wacts button:first-child{background:var(--btn);color:#fff;border-color:transparent}
+.mp-wacts button:hover{box-shadow:0 8px 20px -8px rgba(50,35,130,.55);filter:brightness(1.05)}
+.mp-wacts svg{width:15px;height:15px}
+.mp-fromrow{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-top:9px}
+.mp-fromrow>span{font-size:12px;font-weight:700;color:var(--muted);width:100%}
+.mp-from{min-height:44px;padding:0 12px 0 7px;border-radius:99px;display:flex;align-items:center;gap:7px;font-size:13px;font-weight:600;border:1px solid var(--line);background:#f4f3fb;cursor:pointer}
+.mp-from .mp-wtile{width:28px;height:28px;border-radius:9px;font-size:9px}
+.mp-from[aria-pressed=true]{background:var(--btn);color:#fff;border-color:transparent}
+.mp-detect{display:block;font-size:12.5px;font-weight:650;color:var(--muted);margin-top:5px}
+.mp-detect:empty{display:none}
+[data-theme=dark] .mp-wrow:hover{background:rgba(255,255,255,.1);box-shadow:0 0 22px -6px rgba(170,150,255,.7)}
+[data-theme=dark] .mp-wrow b.neg{color:#ff9bb8}
+[data-theme=dark] .mp-wacts button:not(:first-child),[data-theme=dark] .mp-from:not([aria-pressed=true]){background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.17);color:inherit}
+[data-theme=dark] .mp-wacts button:first-child,[data-theme=dark] .mp-from[aria-pressed=true]{background:#f1efff;color:#17143a}
+/* ---------- thumbs: every control is at least 44px on touch and narrow screens ---------- */
+@media (pointer:coarse), (max-width:760px){
+  .mp-step button::after{inset:-8px}
+  .mp-round::after,.mp-pays .mp-round::after{inset:-7px}
+  button.mp-badge::after{content:'';position:absolute;inset:-9px 0}
+  .mp-bname,.mp-more button{min-height:44px}
+  .mp-name,.mp-pays .mp-name{height:auto;min-height:44px}
+  .mp-wbtn{height:44px}
+  .mp-two .mp-check{width:44px;height:44px}
+  .mp-catrow{gap:3px}
+  .mp-catrow button{max-width:48px;height:44px}
+  .mp-catrow button::after{inset:-2px 0}
+  tr[data-act] td{height:44px}
+  input.mp-range{min-height:44px}
+  .mp-search{min-height:44px}
+  .mp-legend li[data-act]{min-height:44px}
+  .mp-donutrow.tall .mp-legend{gap:0;max-height:100%;overflow:auto}
+  input.mp-range{top:232.5px}
+  .mp-fromto{margin-top:-7px}
+  .mp-pays select{height:44px}
+  .mp-fromto select{height:44px}
+}
+@media (max-width:760px){
+  .mp-quad>.mp-card[data-box=where]{height:auto}
+  .mp-card[data-box=where] .mp-donutrow.tall{position:static;height:auto;margin:66px 20px 0}
+  .mp-card[data-box=where] .mp-foot{position:static;margin:12px 12px 18px 20px}
+}
 </style>
 </head>
 <body>
@@ -661,7 +809,7 @@ function sample(cur){
   return {
     schemaVersion:SCHEMA, name:'Razka', cur, demo:true, theme:'light', range:'period', cycle:'month', order:'small',
     period:{start,payday}, income:3000*k, history, bills, txns,
-    wallets:[{id:'bank',n:'Bank',open:2600*k},{id:'cash',n:'Cash',open:150*k},{id:'ewallet',n:'E-wallet',open:100*k}],
+    wallets:[{id:'bank',n:'Bank',kind:'bank',open:2600*k},{id:'cash',n:'Cash',kind:'cash',open:150*k},{id:'ewallet',n:'E-wallet',kind:'ewallet',open:100*k}],
     budgets:{Food:420*k,Fun:150*k,Transport:140*k,Home:190*k,Gifts:100*k,Clothes:120*k},
     goals:[{id:'g1',n:idr?'Bali trip':'Beach trip',art:'beach',saved:540*k,target:900*k,per:100*k},
       {id:'g2',n:'New laptop',art:'laptop',saved:420*k,target:1400*k,per:60*k},
@@ -686,6 +834,8 @@ function mig(o){
   }
   o.schemaVersion = SCHEMA; o.cycle = o.cycle || 'month'; o.order = o.order || 'small';
   o.budgets = o.budgets || {}; o.range = o.range || 'period';
+  if (!o.wallets.length) o.wallets.push({id:'bank',n:'Bank',kind:'bank',open:0});
+  o.wallets.forEach(w => { w.n = String(w.n ?? 'Wallet'); w.kind = kindOf(w); });   // old saves had no kind
   return o;
 }
 let saveBlocked = false;
@@ -783,8 +933,7 @@ const DICT = {
     Home:'kos kost listrik air laundry galon sabun cleaning wifi pulsa data rent',
     Fun:'nonton bioskop game movie cinema film konser concert spotify netflix',
     Gifts:'kado gift present',
-    Clothes:'baju sepatu kaos celana jaket shoes socks shirt'},
-  wallet:{cash:'cash|tunai',bank:'bank|bca|bri|mandiri|bni',ewallet:'e-?wallet|gopay|ovo|dana|shopeepay'}
+    Clothes:'baju sepatu kaos celana jaket shoes socks shirt'}
 };
 const AMT = /(?<![\w.,])(?:rp\.?\s*|\$)?(\d{1,3}(?:[.,]\d{3}|(?<=rp\.?\s*\d{1,3}) \d{3})+(?!\d)|\d+(?:[.,]\d+)?)\s*(?:(ribu|rb|juta|jt|k)(\d{1,3})?)?(?![a-z\d])/i;
 function wordsToNum(s){
@@ -821,17 +970,18 @@ function parse(text){
     if (/\s\+\s*$/.test(s)) sign='+';
     const low0 = s.toLowerCase();
     const warn = [];
-    if (/\b(transfer|pindah|top ?up)\b/.test(low0)) {
-      const found = [...low0.matchAll(/\b(cash|tunai|bank|bca|bri|mandiri|bni|e-?wallet|gopay|ovo|dana|shopeepay)\b/g)]
-        .map(m => Object.keys(DICT.wallet).find(k => new RegExp('^('+DICT.wallet[k]+')$').test(m[1])));
-      const [from,to] = found;
-      const ok = from && to && from!==to;
-      return {kind:'transfer',amt,wallet:from,to,d,n:'Transfer',cat:'Transfer',in:0,
+    const moving = /\b(transfer|pindah|top ?up)\b/.test(low0) && !/\b(terima|dapat|masuk|received)\b/.test(low0);
+    const hits = walletHits(low0, moving);
+    /* "top up game pakai gopay" is buying something, not moving money */
+    if (moving && !(/\btop ?up\b/.test(low0) && hits.length<2 && /\b(pakai|pake)\b/.test(low0))) {
+      let from = hits.find(h=>/^(dari|from)$/.test(h.prep)), to = hits.find(h=>/^(ke|to)$/.test(h.prep) && h!==from);
+      from = from || hits.find(h=>h!==to); to = to || hits.find(h=>h!==from);
+      const ok = from && to && from.id!==to.id;
+      return {kind:'transfer',amt,wallet:from?.id,to:to?.id,d,n:'Transfer',cat:'Transfer',in:0,
         err: !amt?'Add an amount': !ok?'Say both wallets, like: bank ke dana':''};
     }
-    let wallet = null;
-    for (const [id,al] of Object.entries(DICT.wallet))
-      if (cut(new RegExp('(?:\\b(?:pakai|via|dari|ke)\\s+)?\\b('+al+')\\b','i'))) { wallet=id; break; }
+    const hit = moving ? walletHits(low0, false)[0] : hits[0];
+    if (hit) s = s.slice(0,hit.at)+' '+s.slice(hit.end);
     const note = s.replace(/[$]/g,'').replace(/\s+/g,' ').trim();
     const low = note.toLowerCase();
     const incWord = /uang saku|allowance|beasiswa|scholarship|gaji|freelance|les privat|refund|cashback|terima|dapat|masuk|received|earned|income|salary|jual/.test(low);
@@ -840,7 +990,7 @@ function parse(text){
     const cat = inn ? 'Income' : findCat(low);
     if (isIDR() && amt>0 && amt<100) warn.push(`Did you mean ${amt}k?`);
     const name = note ? note[0].toUpperCase()+note.slice(1) : (inn?'Money in':cat==='Other'?'Spending':cat);
-    return {kind:'spend',amt,n:name,cat,d,wallet:wallet||'bank',in:inn,warn,err: amt>0?'':'Add an amount, like '+(isIDR()?'18k':'4.50')};
+    return {kind:'spend',amt,n:name,cat,d,wallet:hit?.id||mainWallet(),said:!!hit,in:inn,warn,err: amt>0?'':'Add an amount, like '+(isIDR()?'18k':'4.50')};
   });
 }
 
@@ -882,6 +1032,154 @@ function amount(str){
   return Math.round((parseFloat(n)*k + (m[3]?+m[3]*k/10**m[3].length:0))*100)/100;
 }
 
+/* ---------- wallets: what kind each one is, and which one you meant ---------- */
+const KINDS = {bank:['Bank','Banks','#34479e'], ewallet:['E-wallet','E-wallets','#6d3796'], cash:['Cash','Cash','#1d6f4e']};
+/* name, kind, tile colour (dark enough for white letters), initials, ways to type it */
+const BRANDS = [
+  ['BCA','bank','#0a5aa8','BCA','bca'], ['BRI','bank','#00497d','BRI','bri|brimo'], ['Mandiri','bank','#0b3a75','MDR','mandiri|livin'],
+  ['BNI','bank','#b34a08','BNI','bni'], ['CIMB','bank','#8a1029','CIMB','cimb niaga|cimb'], ['BTN','bank','#1b4f8f','BTN','btn'],
+  ['Permata','bank','#0a6b41','PMT','permata'], ['Danamon','bank','#9a4a0c','DNM','danamon'], ['OCBC','bank','#b01119','OCBC','ocbc'],
+  ['Maybank','bank','#7a5d00','MAY','maybank'], ['BSI','bank','#00695e','BSI','bsi'], ['Jago','bank','#a85408','JGO','bank jago|jago'],
+  ['SeaBank','bank','#b34300','SEA','sea ?bank'], ['Jenius','bank','#08698c','JNS','jenius'], ['blu','bank','#0670aa','blu','blu'],
+  ['Neo','bank','#6f5300','NEO','bank neo|neo ?bank|neo'], ['Allo','bank','#512a9e','ALO','allo ?bank|allo'],
+  ['GoPay','ewallet','#00719c','GP','go-?pay|go pay'], ['OVO','ewallet','#4c2a86','OVO','ovo'], ['DANA','ewallet','#0c63ad','DN','dana(?! darurat| pensiun| pendidikan)'],
+  ['ShopeePay','ewallet','#b4360f','SP','shopee ?pay|spay'], ['LinkAja','ewallet','#a3101a','LA','link ?aja'], ['iSaku','ewallet','#1c5598','iS','i-?saku'],
+  ['PayPal','ewallet','#1e3a8a','PP','pay ?pal'], ['Flazz','ewallet','#124a86','FZ','flazz']
+];
+const PREP = 'pakai|pake|via|lewat|dari|ke|from|with|using|to';
+const bare = al => new RegExp('(?<![a-z0-9])(?:'+al+')(?![a-z0-9])','i');
+const brandOf = name => BRANDS.find(b => bare(b[4]).test(String(name)));
+/* what a name sounds like: {kind, brand} or null */
+function detect(name){
+  const b = brandOf(name); if (b) return {kind:b[1], brand:b[0]};
+  if (bare('e-?wallet|e-?money|dompet digital').test(name)) return {kind:'ewallet'};
+  if (bare('cash|tunai|dompet').test(name)) return {kind:'cash'};
+  if (bare('bank|tabungan|rekening').test(name)) return {kind:'bank'};
+  return null;
+}
+const kindOf = w => Object.hasOwn(KINDS, w.kind) ? w.kind : detect(w.n)?.kind || (Object.hasOwn(KINDS, w.id) ? w.id : 'bank');
+const niceName = n => { const b = brandOf(n); return b && new RegExp('^(?:'+b[4]+')$','i').test(n) ? b[0] : n[0].toUpperCase()+n.slice(1); };
+const mainWallet = () => (S.wallets.find(w=>w.id==='bank') || S.wallets.find(w=>kindOf(w)==='bank') || S.wallets[0])?.id || 'bank';
+const walletName = id => String(id||'').startsWith('new:') ? id.slice(4) : S.wallets.find(w=>w.id===id)?.n || '';
+function walletTile(w){
+  const b = brandOf(w.n), letters = b ? b[3] : (/^e-?wallet$/i.test(w.n) ? 'EW' : w.n.split(/\s+/).length>1 ? w.n.split(/\s+/).slice(0,2).map(x=>x[0]).join('') : w.n.slice(0,2)).toUpperCase();
+  return `<i class="mp-wtile" style="--w:${b?b[2]:KINDS[kindOf(w)][2]}" aria-hidden="true">${esc(letters)}</i>`;
+}
+function newWallet(n, kind, open=0){
+  const id = uid(); S.wallets.push({id, n, kind: kind || detect(n)?.kind || 'bank', open}); return id;
+}
+
+/* these meant "my bank" or "my e-wallet" before you could add wallets, so they still do */
+const COMMON = ['BCA','BRI','Mandiri','BNI','GoPay','OVO','ShopeePay'];
+
+/* every wallet named in a line of text, in the order written.
+   "new:Name" means a known bank or e-wallet that you have not added yet. */
+function walletHits(text, moving){
+  const hits = [], low = text.toLowerCase();
+  const ofKind = k => k==='bank' ? mainWallet() : S.wallets.find(w=>kindOf(w)===k)?.id;
+  const look = (al, resolve, needPrep) => {
+    const re = new RegExp('(?<![a-z0-9])(?:('+PREP+')\\s+)?(?:'+al+')(?![a-z0-9-])','g');
+    for (const m of low.matchAll(re)){
+      const at = m.index, end = at+m[0].length, prep = m[1]||'';
+      if (needPrep && !prep && !moving) continue;
+      if (hits.some(h => at<h.end && end>h.at)) continue;
+      const id = resolve(prep); if (id) hits.push({at, end, prep, id});
+    }
+  };
+  const esc_ = s => s.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+  /* your own names first, longest first. A made-up name needs "pakai", "ke"... so "kos 800k" stays a payment */
+  [...S.wallets].sort((a,b)=>b.n.length-a.n.length).forEach(w => {
+    if (/^(bank|cash|e-?wallet)$/i.test(w.n)) return;
+    look(esc_(w.n), () => w.id, !brandOf(w.n));
+  });
+  BRANDS.forEach(b => look(b[4], prep => S.wallets.find(w=>brandOf(w.n)===b)?.id || (prep||moving ? 'new:'+b[0] : COMMON.includes(b[0]) ? ofKind(b[1]) : null), false));
+  look('cash|tunai', () => ofKind('cash') || 'new:Cash', false);
+  look('dompet', () => ofKind('cash') || 'new:Cash', true);
+  look('e-?wallet', () => ofKind('ewallet'), false);
+  look('bank', () => mainWallet(), false);
+  return hits.sort((a,b)=>a.at-b.at);
+}
+
+/* ---------- the "Where your money is" card ---------- */
+function walletsHTML(c){
+  const groups = Object.keys(KINDS).map(k => [k, c.wallets.filter(w=>kindOf(w)===k)]).filter(g=>g[1].length);
+  return `<section class="mp-card mp-light mp-money" data-box="money" data-k="money" style="--s:2" aria-label="Where your money is" tabindex="-1">
+    <h2 class="mp-h">${ic('receipt')}Where your money is<small>${money(c.bank)}</small></h2>
+    ${groups.map(([k,list]) => `<div class="mp-wgroup" data-k="g-${k}"><h3><span>${KINDS[k][list.length>1?1:0]}</span><b>${money(sum(list,w=>w.bal))}</b></h3>
+      <ul>${list.map(w=>`<li data-k="${w.id}"><button type="button" class="mp-wrow" data-act="wallet" data-v="${esc(w.id)}" aria-label="${esc(w.n)}, ${money(w.bal)}. Change">${walletTile(w)}<span>${esc(w.n)}</span><b class="${w.bal<0?'neg':''}">${money(w.bal)}</b></button></li>`).join('')}</ul></div>`).join('')}
+    <div class="mp-wacts" data-k="acts"><button type="button" data-act="addWallet">${ic('plus')}Add wallet</button><button type="button" data-act="moveMoney">${ic('arrow')}Move money</button></div>
+  </section>`;
+}
+
+const kindOptions = Object.entries(KINDS).map(([k,v])=>[k,v[0]]);
+const sameName = (n, but) => S.wallets.some(w => w.id!==but && w.n.toLowerCase()===n.toLowerCase());
+const typedMoney = s => { const t = String(s).trim(), neg = /^[-−]/.test(t), n = amount(neg ? t.slice(1) : t); return neg ? -n : n; };
+
+const walletActions = {
+  wallets: () => {
+    if (REF) { UI.wallets = !UI.wallets; return render(); }
+    const el = $('.mp-money'); if (!el) return;
+    el.scrollIntoView({block:'center', behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth'});
+    el.focus({preventScroll:true});
+  },
+  wallet: id => {
+    const w = calc().wallets.find(x=>x.id===id); if (!w) return;
+    const shown = String(Math.round(w.bal*100)/100);
+    const used = S.txns.filter(x=>x.wallet===id || x.to===id).length;
+    sheet({title:'Money in it now', note:`${esc(w.n)} · ${KINDS[kindOf(w)][0]}. A new number changes the starting amount only. Your payments stay as they are.`,
+      fields:[{k:'now',label:'Money in it now',value:shown,missing:'Type how much is in it'},
+        {k:'n',label:'Wallet name',value:w.n,missing:'Add a name'},
+        {k:'kind',label:'Kind',type:'select',value:kindOf(w),options:kindOptions}],
+      extra:[{label:'Move money',fn:()=>walletActions.moveMoney(id)},
+        {label:'Delete wallet',danger:true,fn:()=>{
+          const why = used ? `${w.n} has ${plural(used,'payment')}, so it cannot be deleted.` : S.wallets.length<2 ? 'You need at least one wallet.' : '';
+          if (why) return $('#e-now').textContent = why;
+          closeSheet(); change(()=>S.wallets = S.wallets.filter(x=>x.id!==id), `${w.n} deleted.`); }}],
+      onSave: v => {
+        const n = v.now===shown ? w.bal : typedMoney(v.now);
+        if (!isFinite(n)) return {now: isIDR() ? 'Enter an amount like 500k, 5jt or 0' : 'Enter an amount like 25 or 0'};
+        if (sameName(v.n,id)) return {n:'You already have a wallet with this name'};
+        change(()=>{ const real = S.wallets.find(x=>x.id===id); if (v.now!==shown) real.open += n - w.bal; real.n = v.n.slice(0,40); real.kind = v.kind; }, `${v.n} saved.`);
+      }});
+  },
+  addWallet: () => {
+    sheet({title:'Add wallet', save:'Add', fields:[
+        {k:'n',label:'Name',hint:'BCA, GoPay, dompet',missing:'Add a name'},
+        {k:'kind',label:'Kind',type:'select',value:'bank',options:kindOptions},
+        {k:'now',label:'Money in it now',type:'money',zero:true,optional:true,hint:isIDR()?'250k':'25'}],
+      onSave: v => {
+        const n = niceName(v.n).slice(0,40);
+        if (sameName(n)) return {n:'You already have a wallet with this name'};
+        change(()=>newWallet(n, v.kind, v.now), `${n} added under ${KINDS[v.kind][1]}.`);
+      }});
+    const name = $('#f-n'), kind = $('#f-kind'), say = document.createElement('small');
+    say.className = 'mp-detect'; say.setAttribute('aria-live','polite'); name.after(say);
+    let mine = false;
+    kind.onchange = () => mine = true;
+    name.oninput = () => {
+      const d = name.value.trim() ? detect(name.value) : null;
+      if (!mine) kind.value = d?.kind || 'bank';
+      say.textContent = !name.value.trim() ? '' : !d ? 'New name. Pick its kind below.'
+        : `Looks like ${d.brand ? d.brand+', ' : ''}${d.kind==='bank'?'a bank':d.kind==='ewallet'?'an e-wallet':'cash'}`;
+    };
+  },
+  moveMoney: from => {
+    if (S.wallets.length<2) { closeSheet(); return toast('Add a second wallet first.'); }
+    const a = S.wallets.some(w=>w.id===from) ? from : mainWallet(), b = S.wallets.find(w=>w.id!==a).id;
+    const list = S.wallets.map(w=>[w.id,w.n]);
+    sheet({title:'Move money', save:'Move', fields:[
+        {k:'from',label:'From',type:'select',value:a,options:list},
+        {k:'to',label:'To',type:'select',value:b,options:list},
+        {k:'amt',label:'Amount',type:'money',hint:isIDR()?'100k':'10'},
+        {k:'fee',label:'Fee, if any',type:'money',zero:true,optional:true,hint:isIDR()?'2500':'0.50'}],
+      onSave: v => {
+        if (v.from===v.to) return {to:'Pick a different wallet'};
+        change(()=>S.txns.push({id:uid(), n:'Transfer', amt:v.amt, cat:'Transfer', kind:'transfer', wallet:v.from, to:v.to, ...(v.fee?{fee:v.fee}:{}), in:0, d:today(), at:Date.now()}),
+          `Moved ${money(v.amt)} to ${walletName(v.to)}.`);
+      }});
+  }
+};
+
 /* ---------- icons (own outline set) ---------- */
 const P = {
   grid:'M4 4h6v8H4zM14 4h6v5h-6zM4 15h6v5H4zM14 12h6v8h-6z',
@@ -892,6 +1190,7 @@ const P = {
   card:'M3 6h18v12H3zM3 10h18',
   bars:'M5 20v-7M12 20V4M19 20V9',
   more:'M5 12h.01M12 12h.01M19 12h.01',
+  sun:'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v2M12 20v2M2 12h2M20 12h2M4.900 4.900l1.400 1.400M17.700 17.700l1.400 1.400M4.900 19.100l1.400-1.400M17.700 6.300l1.400-1.400',
   moon:'M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z',
   reset:'M4 12a8 8 0 1 0 2.600-5.900M4 4v4h4',
   shield:'M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6zM9 12l2 2 4-4',
@@ -928,8 +1227,8 @@ const ARTS = {
   rain:`<rect width="48" height="48" fill="#2f4a78"/><path d="M11 21a7 7 0 0 1 8-7 9 9 0 0 1 16 3 6 6 0 0 1-1 12H15a6 6 0 0 1-4-8z" fill="#dbe7ff"/><path d="M16 33l-2 6M24 33l-2 6M32 33l-2 6" stroke="#8fc4ff" stroke-width="2.200" stroke-linecap="round"/>`,
   other:`<rect width="48" height="48" fill="#5b47b5"/><circle cx="24" cy="24" r="11" fill="#ffd45e"/>`
 };
-const goalArt = (a,i) => `<svg class="art" viewBox="0 0 58 58" aria-hidden="true"><defs><clipPath id="mpc${i}"><circle cx="29" cy="29" r="25"/></clipPath></defs>
-<g clip-path="url(#mpc${i})"><g transform="translate(4 4) scale(1.042)">${ARTS[a]||ARTS.other}</g></g><circle cx="29" cy="29" r="26.500" fill="none" stroke="#f0bd4f" stroke-width="3"/></svg>`;
+const goalArt = (g,i) => `<svg class="art" viewBox="0 0 58 58" aria-hidden="true"><defs><clipPath id="mpc${i}"><circle cx="29" cy="29" r="25"/></clipPath></defs>
+<g clip-path="url(#mpc${i})"><g transform="translate(4 4) scale(1.042)">${artInner(g)}</g></g><circle cx="29" cy="29" r="26.500" fill="none" stroke="#f0bd4f" stroke-width="3"/></svg>`;
 
 /* ---------- round-dot matrix numbers (5x7 font made for this app) ---------- */
 const G = {
@@ -1048,6 +1347,93 @@ function toast(msg,undo){
   toastTimer = setTimeout(()=>n.remove(), undo?6000:2600);
 }
 
+/* ---------- goal pictures: one drawing each, shown square or wide ---------- */
+/* name: [label, top colour, bottom colour, white glyph on a 24 x 24 grid] */
+const P_ = d => `<path d="${d}"/>`, C_ = (x,y,r,f) => `<circle cx="${x}" cy="${y}" r="${r}"${f?' fill="#fff" stroke="none"':''}/>`;
+const R_ = (x,y,w,h,rx,f) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}"${f?' fill="#fff" stroke="none"':''}/>`;
+const GLYPH = {
+  phone:['Phone','#7b6cf6','#4a35c4', R_(7,2,10,20,2.5)+P_('M10.5 18.5h3')],
+  car:['Car','#ff8a5c','#d93a5a', P_('M3 16v-4l2.5-5a2 2 0 0 1 1.8-1h9.4a2 2 0 0 1 1.8 1l2.5 5v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1zM3.5 12h17')+C_(7,17.5,2,1)+C_(17,17.5,2,1)],
+  motorbike:['Motorbike','#4f8df7','#2a48b8', C_(6,18,2.6)+C_(18,18,2.6)+P_('M3.5 15c0-3.5 2.5-5.5 5.5-5.5h2.500c0 3.500 1.500 5.500 4 5.500h.500M13 4h3l2.200 10.500')+R_(3.5,6,8,2.800,1.400,1)],
+  bicycle:['Bicycle','#2fc4a0','#127a86', C_(5.5,16,4)+C_(18.5,16,4)+P_('M5.5 16L10 8h7l1.5 8M10 8l3 8H5.5M9 6h3M17 8l-1-3h2.5')],
+  flight:['Flight','#5cc3ff','#2a6bd6', '<path fill="#fff" stroke="none" d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/>'],
+  abroad:['Abroad','#39b7c9','#2b4fa8', C_(12,12,9)+P_('M3 12h18M12 3c3.5 3 3.5 15 0 18-3.5-3-3.5-15 0-18')],
+  hiking:['Hiking','#6ccf7a','#1f7a5c', P_('M2 20l7-12 4 6 3-4 6 10zM7 11.5l2 1.5 2-1.5')+C_(18,5,2,1)],
+  camera:['Camera','#a472ea','#5a2fa8', P_('M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z')+C_(12,13,3.5)],
+  headphones:['Headphones','#ff7ab0','#a9327f', P_('M4 15v-3a8 8 0 0 1 16 0v3')+R_(3,14,4,6,1.5,1)+R_(17,14,4,6,1.5,1)],
+  gaming:['Gaming','#8a7bff','#3b2a8f', P_('M7 7h10a5 5 0 0 1 5 5l-1 5a2.4 2.4 0 0 1-4.3 1L15 16H9l-1.7 2a2.4 2.4 0 0 1-4.3-1l-1-5a5 5 0 0 1 5-5zM7 10v4M5 12h4')+C_(16,11,1,1)+C_(18,13,1,1)],
+  tablet:['Tablet','#69a8ff','#3f4fc4', R_(5,2,14,20,2.5)+P_('M11 18.5h2')],
+  tv:['TV','#5a6acf','#242c6b', R_(3,7,18,13,2)+P_('M8 3l4 4 4-4M8 23h8')],
+  watch:['Watch','#54556f','#1f2036', R_(7,7,10,10,3)+P_('M9 7l1-5h4l1 5M9 17l1 5h4l1-5M12 10v2.5l1.5 1')],
+  books:['Books','#f2a33c','#c2571f', R_(3,4,4.5,16,1)+R_(7.5,6,4.5,14,1)+P_('M14 6.5l4-1 3.5 14-4 1z')],
+  graduation:['Graduation','#4b5bd6','#1c2270', P_('M12 4L2 9l10 5 10-5zM6 11.5V16c3 3 9 3 12 0v-4.5M22 9v6')],
+  tuition:['Tuition','#3f7fe0','#1d3f8a', P_('M3 9l9-6 9 6zM5.5 11v7M10 11v7M14 11v7M18.5 11v7M3 21h18')],
+  home:['Home','#2fb39b','#12705f', P_('M3 11l9-8 9 8M5 10v10h14V10M10 20v-6h4v6')],
+  ring:['Wedding ring','#f08bb4','#9a3d8c', C_(12,15,6.5)+P_('M9 6l1.5-3h3L15 6l-3 3z')],
+  gift:['Gift','#ff6f8b','#c22a6b', P_('M3 8h18v4H3zM5 12v9h14v-9M12 8v13M12 8c-1.5-5-7-5-6-1.5.5 1.5 6 1.5 6 1.5s5.5 0 6-1.5C19 3 13.5 3 12 8')],
+  sneakers:['Sneakers','#ff9d42','#d1452b', P_('M3 8l4 1 3 3 3-1 3 3 4 1a2 2 0 0 1 1.5 2v2h-18.5zM3 16h18.5M10 12l-1.5 2M13 11.5l-1.2 2')],
+  bag:['Bag','#d97bd6','#7a2f9a', P_('M5 8h14l1 13H4zM8.5 10.5V7a3.5 3.5 0 0 1 7 0v3.5')],
+  guitar:['Guitar','#c98a4b','#7a3f1d', P_('M9.500 21.500c-3 .500-7-3-6.500-6 .300-2 2.500-1.800 3.800-2.800S7.500 9.800 9.500 9.200c2-.500 3.200.800 4 1.800s2.300 2 1.800 4c-.600 2-2.200 1.400-3.500 2.700s-.500 3.400-2.300 3.800zM12.500 11.500L19 5M17.500 3.500l3 3')+C_(8.500,15.500,1.700,1)],
+  concert:['Concert','#b45cf0','#4c1f8f', P_('M9 18V5l11-2v13')+C_(6,18,3,1)+C_(17,16,3,1)],
+  coffee:['Coffee','#b9835a','#6b3f2a', P_('M4 9h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 11h1.5a2.5 2.5 0 0 1 0 5H16.5M8 3v3M12 3v3')],
+  food:['Food','#ffb13d','#d9622b', P_('M6 2v7a3 3 0 0 0 6 0V2M9 2v7M9 12v10M18 22V2c-3 2-4 6-4 11h4')],
+  fitness:['Fitness','#ff6b6b','#a8244d', P_('M6 7v10M3 10v4M18 7v10M21 10v4M6 12h12')],
+  health:['Health','#ff7d7d','#c93a56', P_('M12 20.5C5 16 3 12.5 3 9a4.6 4.6 0 0 1 9-1.3A4.6 4.6 0 0 1 21 9c0 3.5-2 7-9 11.5zM12 9v6M9 12h6')],
+  emergency:['Emergency fund','#38c08a','#0f6b63', P_('M12 2l8 3v6c0 5.5-3.5 9-8 11-4.5-2-8-5.500-8-11V5zM8.500 12l2.500 2.500 4.500-5')],
+  savings:['Savings','#ffc24a','#d97a1c', P_('M5 10.500C6 7 9 6 12 6c2 0 3.500.500 5 1.500L20 6v4l2 2v3l-3 1-2 3h-2.500v-1.500h-4V19H8l-1.500-3C5 14.500 4.500 12.500 5 10.500zM9.500 9h4')+C_(17,11.500,1,1)],
+  business:['Business','#6d7f99','#2e3a56', R_(3,7,18,13,2)+P_('M9 7V4h6v3M3 12h18M11 12v2h2v-2')],
+  pet:['Pet','#f59f6c','#b1503f', C_(5,10.500,2.200,1)+C_(9.500,6,2.200,1)+C_(14.500,6,2.200,1)+C_(19,10.500,2.200,1)+'<path fill="#fff" stroke="none" d="M12 11c3 0 6 4 6 6.500 0 2-2 2.500-3.500 2s-3.500-.600-5 0S6 19.500 6 17.500C6 15 9 11 12 11z"/>'],
+  donation:['Donation','#4cb8c4','#23638f', P_('M12 11C8 8.500 7 6.500 8 5a2.300 2.300 0 0 1 4 0 2.300 2.300 0 0 1 4 0c1 1.500 0 3.500-4 6zM3 15h3l3-1h4a1.500 1.500 0 0 1 0 3h-3M13 17l6-3a1.500 1.500 0 0 1 1.500 2.500L14 21H8l-2-1H3')]
+};
+/* the four first pictures keep their own drawings */
+const FIRST_ART = {other:'Sun', beach:'Trip', laptop:'Laptop', rain:'Rainy day'};
+const ART_NAMES = [...Object.entries(FIRST_ART), ...Object.entries(GLYPH).map(([k,v])=>[k,v[0]])];
+const hasArt = a => a==='photo' || Object.hasOwn(FIRST_ART,a) || Object.hasOwn(GLYPH,a);
+function artInner(g, wide){
+  const a = g.art, W = wide?80:48, H = wide?50:48;
+  if (a==='photo' && okPhoto(g.photo)) return `<image href="${g.photo}" width="${W}" height="${H}" preserveAspectRatio="xMidYMid slice"/>`;
+  if (!Object.hasOwn(GLYPH,a)) return (wide?WIDE:ARTS)[a] || (wide?WIDE:ARTS).other;
+  const k = wide?1.5:1.25;
+  return `<rect width="${W}" height="${H}" fill="url(#ga-${a})"/><circle cx="${W*.84}" cy="${H*.1}" r="${H*.34}" fill="#fff" opacity=".13"/><circle cx="${W*.1}" cy="${H*.96}" r="${H*.26}" fill="#fff" opacity=".09"/>`
+    + `<g transform="translate(${W/2-12*k} ${H/2-12*k}) scale(${k})" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${GLYPH[a][3]}</g>`;
+}
+/* the colours live once in the page, so no picture repeats an id */
+function artDefs(){
+  const el = document.createElement('div'); el.className = 'mp-defs'; el.setAttribute('aria-hidden','true');
+  el.innerHTML = `<svg width="0" height="0"><defs>${Object.entries(GLYPH).map(([k,v])=>`<linearGradient id="ga-${k}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${v[1]}"/><stop offset="1" stop-color="${v[2]}"/></linearGradient>`).join('')}</defs></svg>`;
+  document.body.append(el);
+}
+/* your own photo: cut to a square and shrunk, so it stays tiny */
+async function smallPhoto(file){
+  const img = await createImageBitmap(file), side = Math.min(img.width,img.height);
+  const c = document.createElement('canvas'); c.width = c.height = 192;
+  c.getContext('2d').drawImage(img,(img.width-side)/2,(img.height-side)/2,side,side,0,0,192,192);
+  return c.toDataURL('image/jpeg',.8);
+}
+/* the picture chooser inside a form */
+const artField = f => {
+  const g = f.goal || {art:f.value}, tile = (a,n,pic) => `<button type="button" role="radio" aria-checked="${a===f.value}" data-art="${a}" title="${esc(n)}" aria-label="${esc(n)}">${pic}</button>`;
+  const draw = x => `<svg viewBox="0 0 48 48" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${artInner(x)}</svg>`;
+  return `<input type="hidden" id="f-${f.k}" name="${f.k}" value="${esc(f.value)}"><input type="hidden" name="photo" value="${okPhoto(g.photo)?g.photo:''}">
+    <div class="mp-arts" role="radiogroup" aria-label="Picture">
+      <button type="button" role="radio" class="mp-own-photo" aria-checked="${f.value==='photo'}" data-art="photo" aria-label="My own photo">${okPhoto(g.photo)?draw({art:'photo',photo:g.photo}):ic('plus')+'<span>Photo</span>'}</button>
+      ${ART_NAMES.map(([a,n])=>tile(a,n,draw({art:a}))).join('')}</div>`;
+};
+function bindArtField(form){
+  const box = form.querySelector('.mp-arts'); if (!box) return;
+  const value = box.parentElement.querySelector('input[type=hidden]:not([name=photo])'), photo = form.elements.photo;
+  const choose = b => { box.querySelectorAll('[data-art]').forEach(x=>x.setAttribute('aria-checked', x===b)); value.value = b.dataset.art; };
+  box.onclick = e => { const b = e.target.closest('[data-art]'); if (!b) return;
+    if (b.dataset.art!=='photo' || (photo.value && b.getAttribute('aria-checked')!=='true')) return choose(b);
+    const i = document.createElement('input'); i.type='file'; i.accept='image/*';
+    i.onchange = async () => { if (!i.files[0]) return;
+      try { photo.value = await smallPhoto(i.files[0]); } catch(err){ return toast('That picture could not be read.'); }
+      b.innerHTML = `<svg viewBox="0 0 48 48" aria-hidden="true">${artInner({art:'photo',photo:photo.value})}</svg>`; choose(b); };
+    i.click();
+  };
+  const on = box.querySelector('[aria-checked=true]'); if (on) box.scrollTop = Math.max(0, on.offsetTop - box.offsetTop - 60);
+}
+
 /* ---------- Overview screen ---------- */
 const UI = {tick:0, pick:null, wallets:false, hover:null};
 
@@ -1087,6 +1473,7 @@ function headerHTML(c){
       </form>
       <div class="mp-pop" id="mp-pop">
         <div class="mp-chips">${CATS.map(k=>`<button type="button" class="mp-chip" style="--c:var(--c-${k})" data-act="pick" data-v="${k}" aria-pressed="false">${ic(k)}${k}</button>`).join('')}</div>
+        <div class="mp-fromrow" id="mp-from" role="group" aria-label="Paid from"></div>
         <div class="mp-prev" id="mp-prev" aria-live="polite"></div>
       </div>
     </div>
@@ -1167,7 +1554,7 @@ function goalsHTML(c){
     <h2 class="mp-h">${ic('target')}Goals<small>${c.goalStill>0?`${money(c.goalStill)} still to save this period`:S.goals.length?'All saved for this period':'No goals yet'}</small></h2>
     ${S.goals.length?'':empty('Save for something you want.','addGoal','Add a goal')}
     <div class="mp-tiles">${S.goals.map((g,i)=>{ const step = Math.min(isIDR()?20000:20, g.target-g.saved);
-      return `<article class="mp-goal mp-tile" data-k="${g.id}">${goalArt(g.art,i)}<b class="n">${esc(g.n)}</b>
+      return `<article class="mp-goal mp-tile" data-k="${g.id}">${goalArt(g,i)}<b class="n">${esc(g.n)}</b>
       <p title="${money(g.saved)} of ${money(g.target)}"><b data-num="g${g.id}" data-val="${g.saved}" data-fmt="${isIDR()?'rp':'money'}">${shortMoney(g.saved)}</b> of ${isIDR()?chipMoney(g.target):money(g.target)}</p>
       ${step>0?`<button type="button" data-act="goal" data-v="${g.id}" aria-label="Add ${money(step)} to ${esc(g.n)}">Add ${shortMoney(step)} ${ic('arrow')}</button>`:'<button type="button" disabled>Reached</button>'}</article>`; }).join('')}</div>
   </section>`;
@@ -1211,7 +1598,7 @@ function latestHTML(){
   return `<section class="mp-card mp-dark mp-latest" data-box="latest" data-k="latest" style="--s:6" aria-label="Latest">
     <h2 class="mp-h">${ic('receipt')}Latest<button type="button" class="mp-view" data-act="go" data-v="Spending">View all</button></h2>
     <ul class="mp-rows">${list.map(x=>{ const k = x.in?'Income':x.cat;
-      return `<li class="mp-row mp-tile" data-k="${x.id}" style="--c:${catColor(k)}"><span class="mp-ico">${ic(catIcon(k))}</span><div><strong>${esc(x.n)}</strong><small>${k}</small></div><div class="r"><strong>${x.in?'+':''}${money(x.amt)}</strong><small>${whenWord(x.d)}</small></div></li>`; }).join('') || '<li class="mp-empty">Nothing yet. Type one in the box above.</li>'}</ul>
+      return `<li class="mp-row mp-tile" data-k="${x.id}" style="--c:${catColor(k)}"><span class="mp-ico">${ic(catIcon(k))}</span><div><strong>${esc(x.n)}</strong><small>${x.kind==='transfer'?esc(walletName(x.wallet))+' to '+esc(walletName(x.to)):REF?k:esc(k)+' · '+esc(walletName(x.wallet))}</small></div><div class="r"><strong>${x.in?'+':''}${money(x.amt)}</strong><small>${whenWord(x.d)}</small></div></li>`; }).join('') || '<li class="mp-empty">Nothing yet. Type one in the box above.</li>'}</ul>
   </section>`;
 }
 
@@ -1219,7 +1606,7 @@ function overviewHTML(bankW){
   const c = calc();
   return `<div class="mp-grid" data-k="grid">
     <div class="mp-col a" data-k="a">${headerHTML(c)}${bankHTML(c,bankW)}${goalsHTML(c)}</div>
-    <div class="mp-col b" data-k="b">${safeHTML(c)}${budgetsHTML(c)}</div>
+    <div class="mp-col b" data-k="b">${safeHTML(c)}${REF?'':walletsHTML(c)}${budgetsHTML(c)}</div>
     <div class="mp-col c" data-k="c">${comingHTML(c)}${latestHTML()}</div>
   </div>`;
 }
@@ -1285,7 +1672,7 @@ function fit(){ if (!sheetEl || !window.visualViewport) return; const v = visual
 function sheet({title, note, fields=[], save:label='Save', onSave, extra=[]}){
   closeSheet();
   const el = document.createElement('div'); el.className='mp-sheet'; el.back = document.activeElement;
-  const input = f => f.type==='select'
+  const input = f => f.type==='art' ? artField(f) : f.type==='area' ? `<textarea id="f-${f.k}" name="${f.k}" rows="4">${esc(f.value??'')}</textarea>` : f.type==='select'
     ? `<select id="f-${f.k}" name="${f.k}">${f.options.map(([v,t])=>`<option value="${esc(v)}" ${String(v)===String(f.value??'')?'selected':''}>${esc(t)}</option>`).join('')}</select>`
     : `<input id="f-${f.k}" name="${f.k}" type="${f.type==='date'?'date':'text'}" ${f.type==='money'||f.type==='number'?'inputmode="'+(f.type==='money'?'text':'decimal')+'"':''} value="${esc(f.value??'')}" placeholder="${esc(f.hint||'')}" autocomplete="off">`;
   el.innerHTML = `<div class="mp-back"></div><form class="mp-panel" role="dialog" aria-modal="true" aria-label="${esc(title)}" novalidate>
@@ -1296,6 +1683,7 @@ function sheet({title, note, fields=[], save:label='Save', onSave, extra=[]}){
       <button type="submit" class="mp-btn">${esc(label)}</button></div></form>`;
   document.body.append(el); sheetEl = el; document.body.classList.add('mp-locked'); fit();
   const form = el.querySelector('form');
+  bindArtField(form);
   el.querySelector('.mp-back').onclick = closeSheet;
   el.querySelector('.mp-x').onclick = closeSheet;
   el.querySelectorAll('[data-x]').forEach(b => b.onclick = () => extra[+b.dataset.x].fn(b));
@@ -1316,7 +1704,7 @@ function sheet({title, note, fields=[], save:label='Save', onSave, extra=[]}){
     }
     Object.assign(errors, onSave && !Object.keys(errors).length ? onSave(v)||{} : {});
     let first;
-    for (const f of fields){ el.querySelector('#e-'+f.k).textContent = errors[f.k]||''; form.elements[f.k].setAttribute('aria-invalid', !!errors[f.k]); if (errors[f.k] && !first) first=form.elements[f.k]; }
+    for (const f of fields){ el.querySelector('#e-'+f.k).textContent = errors[f.k]||''; if (f.type!=='art') form.elements[f.k].setAttribute('aria-invalid', !!errors[f.k]); if (errors[f.k] && !first) first=form.elements[f.k]; }
     if (first) { first.focus(); first.scrollIntoView({block:'center'}); } else closeSheet();
   };
   if (matchMedia('(pointer:fine)').matches) form.querySelector('input,select')?.focus();
@@ -1490,7 +1878,7 @@ function afterBillsCard(c){
 function allBillsCard(c){
   const {before,after}=billList(c);
   const row = b => `<li data-k="${b.id}${b.due}">${ico(b.icon||'Other',iconCol(b.icon))}<button type="button" class="mp-name" data-act="editBill" data-v="${b.id}"><strong>${esc(b.n)}</strong> <small class="${b.due<c.t?'bad':''}">${b.due<c.t?'late':shortDay(b.due)}</small></button>
-    <b>${money(b.amt)}</b><button type="button" class="mp-check" data-act="pay" data-v="${b.id}" aria-label="Mark ${esc(b.n)} paid"><i>${ic('check')}</i></button></li>`;
+    <b title="${money(b.amt)}">${isIDR()?shortMoney(b.amt):money(b.amt)}</b><button type="button" class="mp-check" data-act="pay" data-v="${b.id}" aria-label="Mark ${esc(b.n)} paid"><i>${ic('check')}</i></button></li>`;
   const group=(t,l)=>`<div><p class="mp-gh"><span>${t}</span><b>${money(sum(l,b=>b.amt))}</b></p><ul>${l.map(row).join('')||'<li class="mp-empty">Nothing here.</li>'}</ul></div>`;
   return card({id:'bills',tone:'light',span:2,icon:'receipt',title:'All bills',badge:[`${before.length+after.length} open`,'grey'],cls:'scroll',
     body:`<div class="mp-two">${group('Before payday',before)}${group('After payday',after)}</div>`});
@@ -1535,7 +1923,7 @@ const billActions = {
   pay: (id, el) => {
     const b=S.bills.find(x=>x.id===id); if (!b||b.done) return;
     const from=mid(el);
-    change(()=>{ S.txns.push({id:uid(),n:b.n,amt:b.amt,cat:'Bills',kind:'bill',wallet:'bank',ref:b.id,icon:b.icon,prevDue:b.due,d:today(),at:Date.now()});
+    change(()=>{ S.txns.push({id:uid(),n:b.n,amt:b.amt,cat:'Bills',kind:'bill',wallet:mainWallet(),ref:b.id,icon:b.icon,prevDue:b.due,d:today(),at:Date.now()});
       if (b.repeat==='once') b.done=true; else b.due=nextDue(b,b.due); }, `${b.n} paid. ${money(calc().bank-b.amt)} left in your money.`);
     const to=$('[data-chip=bank]')||$('[data-box=paid] .mp-num')||$('[data-box=count] .mp-num');
     if (to) { coins(from,mid(to),9); setTimeout(()=>floatChip(to,'−'+money(b.amt)),450); }
@@ -1548,7 +1936,7 @@ const billActions = {
 UI.more = null;
 const GOAL_COL = ['#f26b3a','#8b5cf6','#14a38b','#3b6cf2','#e0408f','#f0a020'];
 const goalCol = i => GOAL_COL[i%GOAL_COL.length];
-const squareArt = (a,cls) => `<svg class="${cls}" viewBox="0 0 48 48" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${ARTS[a]||ARTS.other}</svg>`;
+const squareArt = (g,cls) => `<svg class="${cls}" viewBox="0 0 48 48" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${artInner(g)}</svg>`;
 /* wide drawings for the big picture, so nothing gets cut off */
 const WIDE = {
   beach:`<rect width="80" height="50" fill="#ffb27a"/><circle cx="55" cy="17" r="8" fill="#fff1a8"/><path d="M0 30q20-4 40 0t40 0v20H0z" fill="#2a8fae"/><path d="M0 41q22-7 48-2t32 1v10H0z" fill="#f4d9a0"/><path d="M23 40q1-11 6-19" stroke="#5a3418" stroke-width="2.4" fill="none"/><path d="M29 21q-9-4-13 3 8-3 13-3 0-9 9-9-7 3-9 9 9-2 12 5-6-5-12-5z" fill="#1d6b47"/>`,
@@ -1556,7 +1944,7 @@ const WIDE = {
   rain:`<rect width="80" height="50" fill="#2f4a78"/><g transform="translate(16 2)"><path d="M11 21a7 7 0 0 1 8-7 9 9 0 0 1 16 3 6 6 0 0 1-1 12H15a6 6 0 0 1-4-8z" fill="#dbe7ff"/><path d="M16 33l-2 6M24 33l-2 6M32 33l-2 6" stroke="#8fc4ff" stroke-width="2.2" stroke-linecap="round"/></g><path d="M10 9l-2 6M68 11l-2 6M14 31l-2 6M66 33l-2 6" stroke="#8fc4ff" stroke-opacity=".5" stroke-width="1.4" stroke-linecap="round"/>`,
   other:`<rect width="80" height="50" fill="#5b47b5"/><circle cx="40" cy="25" r="11" fill="#ffd45e"/>`
 };
-const wideArt = a => `<svg class="full" viewBox="0 0 80 50" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${WIDE[a]||WIDE.other}</svg>`;
+const wideArt = g => `<svg class="full" viewBox="0 0 80 50" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${artInner(g,true)}</svg>`;
 const openGoals = () => S.goals.filter(g=>g.saved<g.target);
 const firstGoal = () => [...openGoals()].sort((a,b)=>goalPays(a)-goalPays(b))[0];
 const lastGoal = () => [...openGoals()].filter(g=>g.per>0).sort((a,b)=>goalPays(b)-goalPays(a))[0];
@@ -1581,7 +1969,7 @@ function wayCard(c){
       <circle cx="${x0}" cy="${Y(t0)}" r="12" fill="#fff" opacity=".3"/><circle cx="${x0}" cy="${Y(t0)}" r="5" fill="#fff"/>
       <text x="28" y="287">Today</text><text x="${W-28}" y="287" text-anchor="end">${shortDay(date)}, ${day(date).getFullYear()}</text>
     </svg>
-    ${open.map(g=>{ const i=goalPays(g); return `<span class="mp-mile" data-k="m${g.id}" style="left:${X(i)}px;top:${Y(total(i))}px" data-tip="${longDay(payNo(i))} <b>${money(total(i))}</b>, ${esc(g.n)}">${squareArt(g.art,'')}</span>`; }).join('')}
+    ${open.map(g=>{ const i=goalPays(g); return `<span class="mp-mile" data-k="m${g.id}" style="left:${X(i)}px;top:${Y(total(i))}px" data-tip="${longDay(payNo(i))} <b>${money(total(i))}</b>, ${esc(esc(g.n))}">${squareArt(g,'')}</span>`; }).join('')}
     ${tipAt(x1-40, Math.max(112,Y(t1)-56), `${longDay(date)} <b>${money(t1)}</b>, ${esc(last.n)}`, W)}`,
     foot:`Next payday is ${shortDay(c.payday)}`});
 }
@@ -1600,7 +1988,7 @@ function firstCard(){
   return card({id:'first',tone:'violet',icon:'flag',title:g.n,badge:[isFinite(n)?plural(n,'payday'):'Paused','white'],
     body:`${bigNum('togo',g.target-g.saved,'to go',108)}
       <button type="button" class="mp-wbtn mp-corner" data-act="goal" data-v="${g.id}">${ic('plus')}Add ${shortMoney(step)}</button>
-      <div class="mp-reveal" data-k="art">${wideArt(g.art)}<div style="left:${(f*100).toFixed(1)}%"></div></div>`,
+      <div class="mp-reveal" data-k="art">${wideArt(g)}<div style="left:${(f*100).toFixed(1)}%"></div></div>`,
     foot:`${money(g.saved)} of ${money(g.target)} saved`});
 }
 function eachCard(c){
@@ -1624,7 +2012,7 @@ function moreCard(){
 function allGoalsCard(){
   return card({id:'goalsall',tone:'light',span:2,icon:'target',title:'All goals',badge:[plural(S.goals.length,'goal'),'grey'],cls:'scroll',
     body:S.goals.length?`<ul class="mp-rows2">${S.goals.map((g,i)=>{ const n=goalPays(g);
-      return `<li data-k="${g.id}">${squareArt(g.art,'mp-thumb')}<button type="button" class="mp-name col" data-act="editGoal" data-v="${g.id}"><strong>${esc(g.n)}</strong><small>${n===0?'Reached':isFinite(n)?'Ready '+longDay(payNo(n)):'Set an amount'}</small></button>
+      return `<li data-k="${g.id}">${squareArt(g,'mp-thumb')}<button type="button" class="mp-name col" data-act="editGoal" data-v="${g.id}"><strong>${esc(g.n)}</strong><small>${n===0?'Reached':isFinite(n)?'Ready '+longDay(payNo(n)):'Set an amount'}</small></button>
         <div class="mp-mid"><p><b>${shortMoney(g.saved)}</b> of ${shortMoney(g.target)}</p>${bar(g.saved/g.target,goalCol(i),g.n+' saved')}</div>${stepper('stepGoal',g.id,g.n,shortMoney(g.per),'a payday')}</li>`; }).join('')}</ul>`
       : empty('Nothing to save for yet.','addGoal','Add a goal')});
 }
@@ -1636,15 +2024,16 @@ function goalsView(c){
 }
 
 /* money moves from your wallet into the goal */
-function putInGoal(g, amt){ g.saved+=amt; S.txns.push({id:uid(),n:g.n,amt,cat:'Goal',kind:'goal',wallet:'bank',ref:g.id,d:today(),at:Date.now()+Math.random()}); }
+function putInGoal(g, amt){ g.saved+=amt; S.txns.push({id:uid(),n:g.n,amt,cat:'Goal',kind:'goal',wallet:mainWallet(),ref:g.id,d:today(),at:Date.now()+Math.random()}); }
 function goalForm(g){
   sheet({title:g?'Edit goal':'New goal',
     fields:[{k:'n',label:'Name',value:g?.n,hint:'New phone',missing:'Add a name'},
       {k:'target',label:'Target',type:'money',value:g?String(g.target):'',hint:isIDR()?'5jt':'900'},
       {k:'saved',label:'Already saved',type:'money',zero:true,optional:true,value:g?String(g.saved):'',hint:'0'},
       {k:'per',label:'Save each payday',type:'money',zero:true,optional:true,value:g?String(g.per):'',hint:isIDR()?'100k':'50'},
-      {k:'art',label:'Picture',type:'select',value:g?.art||'other',options:[['other','Sun'],['beach','Trip'],['laptop','Laptop'],['rain','Rainy day']]}],
-    onSave:v=>{ change(()=>{ const o={n:v.n,target:v.target,saved:v.saved,per:v.per,art:v.art};
+      {k:'art',label:'Picture',type:'art',value:g?.art||'other',goal:g,optional:true}],
+    onSave:v=>{ const photo=sheetEl.querySelector('[name=photo]').value;
+      change(()=>{ const o={n:v.n,target:v.target,saved:v.saved,per:v.per,art:v.art, ...(v.art==='photo'?{photo}:{photo:undefined})};
         if (g) Object.assign(S.goals.find(x=>x.id===g.id),o); else S.goals.push({id:uid(),...o}); }, g?'Goal saved.':`${v.n} added.`); },
     extra:g?[{label:'Delete',danger:true,fn:()=>{ closeSheet(); change(()=>S.goals=S.goals.filter(x=>x.id!==g.id), `${g.n} deleted.`); }},
       {label:'Add money',fn:()=>addToGoal(g.id)}]:[]});
@@ -1694,7 +2083,7 @@ function zeroCard(c){
       <path d="${straight(pts)}L${x0} 268z" fill="url(#zrf)"/><path d="${straight(pts)}" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.6"/>
       <path d="${straight(pts.slice(0,3))}" fill="none" stroke="#fff" stroke-width="2.4"/>
       <circle cx="${x0}" cy="${Y(t0)}" r="4.5" fill="#fff"/>
-      ${list.filter(x=>x.p.n<N).map(x=>`<circle cx="${X(x.p.n)}" cy="${Y(total(x.p.n))}" r="5" fill="#fff" data-tip="${payDate(x.p.n)}, <b>${esc(x.d.n)}</b> gone"/>`).join('')}
+      ${list.filter(x=>x.p.n<N).map(x=>`<circle cx="${X(x.p.n)}" cy="${Y(total(x.p.n))}" r="5" fill="#fff" data-tip="${payDate(x.p.n)}, <b>${esc(esc(x.d.n))}</b> gone"/>`).join('')}
       <circle cx="${x1}" cy="264" r="5" fill="#70184f" stroke="#fff" stroke-width="2.4"/>
       <text x="28" y="288">Today</text><text x="${W-28}" y="288" text-anchor="end">${monthYear(date)}</text>
     </svg>${tipAt(x1-30, 190, `${monthYear(date)} <b>${money(0)}</b>, ${esc(last.d.n)} gone`, W)}`,
@@ -1750,7 +2139,7 @@ function debtsView(c){
 }
 
 /* paying: money leaves the wallet and the debt shrinks */
-function payOne(d, amt){ d.left=Math.max(0,d.left-amt); S.txns.push({id:uid(),n:d.n,amt,cat:'Debt',kind:'debt',wallet:'bank',ref:d.id,d:today(),at:Date.now()+Math.random()}); }
+function payOne(d, amt){ d.left=Math.max(0,d.left-amt); S.txns.push({id:uid(),n:d.n,amt,cat:'Debt',kind:'debt',wallet:mainWallet(),ref:d.id,d:today(),at:Date.now()+Math.random()}); }
 function debtForm(d){
   sheet({title:d?'Edit debt':'Add a debt', note:'PayLater, a loan from a friend, an installment.',
     fields:[{k:'n',label:'Name',value:d?.n,hint:'PayLater',missing:'Add a name'},
@@ -1775,7 +2164,7 @@ const debtActions = {
 };
 
 /* ---------- Spending ---------- */
-UI.search = ''; UI.only = null; UI.allTime = false;
+UI.from = null; UI.search = ''; UI.only = null; UI.allTime = false;
 const spentPerDay = c => Array.from({length:diff(c.start,c.t)+1},(_,i)=>{ const d=addDays(c.start,i), l=c.spend.filter(x=>x.d===d); return {d,v:sum(l,x=>x.amt),n:l.length}; });
 
 function quickCard(){
@@ -1811,15 +2200,15 @@ function usualCard(c){
 }
 function paymentsCard(c){
   const s=UI.search.trim().toLowerCase();
-  const all=S.txns.filter(x=>(x.kind==='spend'||x.kind==='transfer') && (UI.allTime||s||x.d>=c.start)).sort((a,b)=>a.d===b.d?b.at-a.at:a.d<b.d?1:-1);
-  const list=all.filter(x=>(!UI.only||x.cat===UI.only) && (!s||(x.n+' '+x.cat+' '+shortDay(x.d)+' '+x.amt).toLowerCase().includes(s)));
+  const all=S.txns.filter(x=>(x.kind==='spend'||x.kind==='transfer'||x.kind==='other') && (UI.allTime||s||x.d>=c.start)).sort((a,b)=>a.d===b.d?b.at-a.at:a.d<b.d?1:-1);
+  const list=all.filter(x=>(!UI.only||x.cat===UI.only) && (!s||(x.n+' '+x.cat+' '+shortDay(x.d)+' '+x.amt+' '+walletName(x.wallet)+' '+walletName(x.to)).toLowerCase().includes(s)));
   const shown=list.slice(0,150);
   const opts=x=>[...new Set([...cats(),'Other',x.cat])].map(k=>`<option ${k===x.cat?'selected':''}>${esc(k)}</option>`).join('');
   return card({id:'payments',tone:'light',span:3,icon:'receipt',title:'All payments',cls:'scroll',
-    right:`<span class="mp-headacts"><label class="mp-search" data-k="search" data-keep>${ic('search')}<input data-in="search" type="search" placeholder="Search" aria-label="Search payments"></label><b data-k="tot">${money(sum(list,x=>x.in||x.kind==='transfer'?0:x.amt))}</b></span>`,
-    body:`<ul class="mp-pays">${shown.map(x=>{ const k=x.in?'Income':x.cat;
-      return `<li data-k="${x.id}">${ico(catIcon(k),catColor(k))}<button type="button" class="mp-name" data-act="editTxn" data-v="${x.id}"><strong>${esc(x.n)}</strong> <small>${whenWord(x.d)}${x.wallet!=='bank'?' · '+esc(S.wallets.find(w=>w.id===x.wallet)?.n||''):''}</small></button>
-        ${x.in||x.kind==='transfer'?`<span class="mp-fixed">${esc(k)}</span>`:`<select data-in="cat" data-id="${x.id}" aria-label="Category of ${esc(x.n)}">${opts(x)}</select>`}
+    right:`<span class="mp-headacts"><label class="mp-search" data-k="search" data-keep>${ic('search')}<input data-in="search" type="search" placeholder="Search" aria-label="Search payments"></label><b data-k="tot">${money(sum(list,x=>x.in||x.kind!=='spend'?0:x.amt))}</b></span>`,
+    body:`<ul class="mp-pays">${shown.map(x=>{ const k=x.in?'Income':x.cat, fixed=x.in||x.kind==='transfer'||x.kind==='other';
+      return `<li data-k="${x.id}">${ico(catIcon(k),catColor(k))}<button type="button" class="mp-name" data-act="editTxn" data-v="${x.id}"><strong>${esc(x.n)}</strong> <small>${whenWord(x.d)}${x.photo?' · photo':''}${REF?'':' · '+esc(walletName(x.wallet))+(x.kind==='transfer'?' to '+esc(walletName(x.to))+(x.fee?', fee '+money(x.fee):''):'')}</small></button>
+        ${fixed?`<span class="mp-fixed">${esc(k)}</span>`:`<select data-in="cat" data-id="${x.id}" aria-label="Category of ${esc(x.n)}">${opts(x)}</select>`}
         <b>${x.in?'+':''}${money(x.amt)}</b><button type="button" class="mp-round" data-act="delTxn" data-v="${x.id}" aria-label="Delete ${esc(x.n)}">${ic('trash')}</button></li>`; }).join('')
       || `<li class="mp-empty">${s||UI.only?'No payment matches that.':'Nothing spent yet.'}</li>`}
       <li class="mp-more" data-k="more"><button type="button" data-act="allTime">${UI.allTime?'Show this period only':'Show older payments too'}</button></li></ul>`});
@@ -1843,8 +2232,10 @@ const spendActions = {
   delTxn: id => { const x=S.txns.find(t=>t.id===id); change(()=>S.txns=S.txns.filter(t=>t.id!==id), `${x.n} deleted.`); },
   editTxn: id => { const x=S.txns.find(t=>t.id===id);
     sheet({title:'Edit payment', fields:[{k:'n',label:'Name',value:x.n,missing:'Add a name'},{k:'amt',label:'Amount',type:'money',value:String(x.amt)},{k:'d',label:'Date',type:'date',value:x.d},
-      {k:'wallet',label:'Paid from',type:'select',value:x.wallet,options:S.wallets.map(w=>[w.id,w.n])}],
-      onSave:v=>{ if (v.d>today()) return {d:'This day has not happened yet'}; change(()=>Object.assign(S.txns.find(t=>t.id===id),v),'Payment saved.'); }}); }
+      {k:'wallet',label:x.kind==='transfer'?'From':x.in?'Into':'Paid from',type:'select',value:x.wallet,options:S.wallets.map(w=>[w.id,w.n])},
+      ...(x.kind==='transfer'?[{k:'to',label:'To',type:'select',value:x.to,options:S.wallets.map(w=>[w.id,w.n])}]:[])],
+      extra:[{label:x.photo?'See receipt':'Add receipt photo',fn:()=>x.photo?seePhoto(id):addPhoto(id)}],
+      onSave:v=>{ if (v.d>today()) return {d:'This day has not happened yet'}; if (v.to && v.to===v.wallet) return {to:'Pick a different wallet'}; change(()=>Object.assign(S.txns.find(t=>t.id===id),v),'Payment saved.'); }}); }
 };
 
 /* ---------- Reports ---------- */
@@ -1916,26 +2307,395 @@ const reportActions = {
   }
 };
 
+/* ---------- patungan: friends who owe you, and student tools ---------- */
+const owed = () => S.owed || (S.owed=[]);
+const owedLeft = q => Math.max(0, q.amt - q.paid);
+const walletField = () => ({k:'wallet',label:'From which wallet',type:'select',value:mainWallet(),options:S.wallets.map(w=>[w.id,w.n])});
+const move = (n,amt,wallet,extra) => S.txns.push({id:uid(), n, amt, cat:'Other', kind:'other', wallet, in:0, d:today(), at:Date.now()+Math.random(), ...extra});
+
+function splitForm(){
+  sheet({title:'Split a bill', note:'You paid for everyone. Your share counts as spending; the rest is owed to you.', save:'Split it',
+    fields:[{k:'n',label:'What was it',hint:'Makan bareng',missing:'Add a name'},
+      {k:'amt',label:'Total you paid',type:'money',hint:isIDR()?'120k':'30'},
+      {k:'who',label:'Friends, with commas',hint:'Dika, Sari',missing:'Add at least one friend'}, walletField()],
+    onSave:v=>{
+      const names = v.who.split(/[,&+]| dan /i).map(x=>x.trim()).filter(Boolean).slice(0,30);
+      if (!names.length) return {who:'Add at least one friend'};
+      const each = isIDR() ? Math.ceil(v.amt/(names.length+1)/100)*100 : Math.ceil(v.amt*100/(names.length+1))/100;
+      const mine = Math.round((v.amt - each*names.length)*100)/100;
+      if (mine < 0) return {amt:'Too small to split this many ways'};
+      change(()=>{
+        const cat = findCat(v.n.toLowerCase())?.c || 'Food';
+        if (mine) S.txns.push({id:uid(), n:v.n, amt:mine, cat, kind:'spend', wallet:v.wallet, in:0, d:today(), at:Date.now()});
+        names.forEach(who=>{ const id=uid(); owed().push({id, who, amt:each, paid:0, note:v.n, d:today()}); move(`Patungan: ${v.n}, ${who}`, each, v.wallet); });
+      }, `${names.length} owe you ${money(each)} each.`); }});
+}
+function lendForm(){
+  sheet({title:'I lent money', save:'Save',
+    fields:[{k:'who',label:'Who',hint:'Dika',missing:'Add a name'},{k:'amt',label:'Amount',type:'money',hint:isIDR()?'50k':'20'},{k:'note',label:'For what',optional:true,hint:'Ojek'}, walletField()],
+    onSave:v=>change(()=>{ owed().push({id:uid(), who:v.who, amt:v.amt, paid:0, note:v.note, d:today()}); move(`Lent to ${v.who}`, v.amt, v.wallet); }, `${v.who} owes you ${money(v.amt)}.`)});
+}
+function gotPaid(id){
+  const q = owed().find(x=>x.id===id);
+  sheet({title:`${q.who} paid you`, note:`${money(owedLeft(q))} still owed.`, save:'Got it',
+    fields:[{k:'amt',label:'Amount',type:'money',value:String(owedLeft(q))},{...walletField(),label:'Into which wallet'}],
+    onSave:v=>{ if (v.amt > owedLeft(q)) return {amt:'That is more than they owe'};
+      change(()=>{ owed().find(x=>x.id===id).paid += v.amt; move(`${q.who} paid back`, v.amt, v.wallet, {in:v.amt?1:0, ref:id}); }, `${money(v.amt)} back from ${q.who}.`); },
+    extra:[{label:'Forget this one',danger:true,fn:()=>{ closeSheet(); change(()=>S.owed=S.owed.filter(x=>x.id!==id), 'Removed.'); }}]});
+}
+const REMIND = {
+  casual:['Casual',(n,a,w)=>`Hai ${n}! Patungan ${w} kemarin masih ${a} ya. Kalau sempat tolong transfer, makasih!`],
+  polite:['Polite',(n,a,w)=>`Halo ${n}, maaf mengganggu. Mau mengingatkan soal ${w}, masih ada ${a}. Terima kasih banyak ya.`],
+  english:['English',(n,a,w)=>`Hi ${n}! Just a reminder: ${a} is still open for ${w}. Thank you!`]
+};
+function remind(id){
+  const q = owed().find(x=>x.id===id), msg = k => REMIND[k][1](q.who, money(owedLeft(q)), q.note || (k==='english'?'the loan':'pinjaman'));
+  const text = () => sheetEl.querySelector('#f-msg').value;
+  sheet({title:`Remind ${q.who}`, save:'Open WhatsApp',
+    fields:[{k:'tone',label:'Tone',type:'select',value:'casual',options:Object.entries(REMIND).map(([k,v])=>[k,v[0]])},{k:'msg',label:'Message, you can change it',type:'area',value:msg('casual')}],
+    onSave:v=>{ window.open('https://wa.me/?text='+encodeURIComponent(v.msg),'_blank','noopener'); },
+    extra:[{label:'Copy text',fn:()=>{ const t=text(), done=()=>toast('Message copied.');
+      (navigator.clipboard?.writeText(t) || Promise.reject()).then(done).catch(()=>{ const a=sheetEl.querySelector('#f-msg'); a.select(); document.execCommand('copy'); done(); }); }}]});
+  sheetEl.querySelector('#f-tone').onchange = e => sheetEl.querySelector('#f-msg').value = msg(e.target.value);
+}
+
+/* student tools: each one makes an ordinary goal, bill or budget */
+function semesterForm(){
+  sheet({title:'Semester fee', note:'Makes a goal and works out what to save each payday.', save:'Plan it',
+    fields:[{k:'amt',label:'Fee',type:'money',hint:isIDR()?'4,5jt':'900'},{k:'d',label:'Pay it by',type:'date',value:addDays(today(),150)}],
+    onSave:v=>{ if (v.d<=today()) return {d:'Pick a day after today'};
+      let n=0, p=S.period.payday; while (p<=v.d && n<400) { n++; p=nextPay(p); }
+      const per = isIDR() ? Math.ceil(v.amt/Math.max(1,n)/1000)*1000 : Math.ceil(v.amt/Math.max(1,n));
+      change(()=>S.goals.push({id:uid(), n:'Semester fee', art:'tuition', saved:0, target:v.amt, per}), n?`Save ${money(per)} on each of ${plural(n,'payday')}.`:`No payday before then, so save ${money(v.amt)} now.`); }});
+}
+function costForm(){
+  sheet({title:'Tryout or book cost', note:'Adds it to Bills, so it is kept out of your safe to spend.', save:'Add it',
+    fields:[{k:'n',label:'What',value:'UTBK tryout',missing:'Add a name'},{k:'amt',label:'Cost',type:'money',hint:isIDR()?'75k':'15'},{k:'d',label:'Due',type:'date',value:addDays(today(),7)}],
+    onSave:v=>change(()=>S.bills.push({id:uid(), n:v.n, amt:v.amt, due:v.d, repeat:'once', dom:day(v.d).getDate(), icon:'spark'}), `${v.n} added to Bills.`)});
+}
+const EATS = [['30000','Very careful, Rp30rb a day'],['45000','Normal, Rp45rb a day'],['60000','Comfy, Rp60rb a day']];
+function eatsForm(){
+  const days = S.cycle==='week'?7:S.cycle==='2week'?14:30;
+  sheet({title:'Cheap eats budget', note:`Sets your Food budget for ${days} days.`, save:'Set it',
+    fields:[{k:'a',label:'How you want to eat',type:'select',value:'45000',options:EATS}],
+    onSave:v=>change(()=>S.budgets.Food = +v.a*days, `Food budget is now ${money(+v.a*days)}.`)});
+}
+
+function owedCard(){
+  const open = owed().filter(q=>owedLeft(q)>0), total = sum(open,owedLeft);
+  return card({id:'owed',tone:'light',span:2,icon:'wallet',title:'Friends owe you',badge:[shortMoney(total),total?'grey':'ok'],cls:'scroll',
+    body:open.length?`<ul class="mp-pays mp-owed">${open.map(q=>`<li data-k="${q.id}">${ico('wallet','#3b6cf2')}<button type="button" class="mp-name" data-act="gotPaid" data-v="${q.id}"><strong>${esc(q.who)}</strong> <small>${esc(q.note||shortDay(q.d))}</small></button>
+      <b>${shortMoney(owedLeft(q))}</b><button type="button" class="mp-pill" data-act="remind" data-v="${q.id}">Remind</button><button type="button" class="mp-pill on" data-act="gotPaid" data-v="${q.id}">Paid</button></li>`).join('')}</ul>`
+      : empty('Nobody owes you anything.')});
+}
+const splitCard = () => card({id:'split',tone:'violet',icon:'swap',title:'Patungan',
+  body:doc('Paid for everyone? Split it here and see who still owes you.', `${wbtn('split','Split a bill')}${wbtn('lend','I lent money','mp-gbtn')}`)});
+const studentCard = () => card({id:'student',tone:'blue',icon:'spark',title:'Student tools',
+  body:doc('', `${wbtn('semester','Semester fee')}${wbtn('cost','Tryout or book cost','mp-gbtn')}${isIDR()?wbtn('eats','Cheap eats budget','mp-gbtn'):''}`)});
+const friendActions = {
+  split:splitForm, lend:lendForm, gotPaid, remind, semester:semesterForm, cost:costForm, eats:eatsForm
+};
+
+/* ---------- receipt photos, kept in the browser's photo box (IndexedDB) ---------- */
+let photoDB = null;
+const openPhotos = () => photoDB || (photoDB = new Promise((ok,no) => {
+  const r = indexedDB.open('money2027',1);
+  r.onupgradeneeded = () => r.result.createObjectStore('img');
+  r.onsuccess = () => ok(r.result); r.onerror = () => { photoDB=null; no(r.error); };
+}));
+const photoTx = async (mode, fn) => { const db = await openPhotos(); return new Promise((ok,no) => {
+  const t = db.transaction('img',mode), req = fn(t.objectStore('img'));
+  t.oncomplete = () => ok(req?.result); t.onerror = t.onabort = () => no(t.error); }); };
+const getPhoto = id => photoTx('readonly', s => s.get(id));
+const putPhoto = (id,url) => photoTx('readwrite', s => s.put(url,id));
+const dropPhoto = id => photoTx('readwrite', s => s.delete(id));
+const okPhoto = v => typeof v==='string' && v.length<6e6 && /^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(v);
+
+/* a phone photo is huge, so keep a smaller copy */
+async function shrink(file){
+  const img = await createImageBitmap(file), k = Math.min(1, 1200/Math.max(img.width,img.height));
+  const c = document.createElement('canvas'); c.width = Math.round(img.width*k); c.height = Math.round(img.height*k);
+  c.getContext('2d').drawImage(img,0,0,c.width,c.height);
+  return c.toDataURL('image/jpeg',.72);
+}
+function addPhoto(id){
+  const i = document.createElement('input'); i.type='file'; i.accept='image/*';
+  i.onchange = async () => { if (!i.files[0]) return;
+    try { await putPhoto(id, await shrink(i.files[0])); }
+    catch(e){ return toast('Could not keep that photo.'); }
+    closeSheet(); change(()=>{ const x=S.txns.find(t=>t.id===id); if (x) x.photo=1; }, 'Receipt kept.'); };
+  i.click();
+}
+async function seePhoto(id){
+  let url; try { url = await getPhoto(id); } catch(e){}
+  if (!okPhoto(url)) return toast('That photo is not on this device.');
+  sheet({title:'Receipt', save:'Close',
+    extra:[{label:'Remove photo',danger:true,fn:()=>{ closeSheet(); change(()=>{ const x=S.txns.find(t=>t.id===id); if (x) delete x.photo; }, 'Photo removed.'); }}]});
+  const img = document.createElement('img'); img.src = url; img.alt = 'Receipt photo'; img.className = 'mp-receipt';
+  sheetEl.querySelector('.mp-acts').before(img);
+}
+async function photosFor(state){
+  const out = {};
+  for (const x of state.txns.filter(t=>t.photo)) { try { const v = await getPhoto(x.id); if (okPhoto(v)) out[x.id]=v; } catch(e){} }
+  return out;
+}
+async function keepPhotos(images){
+  for (const [id,v] of Object.entries(images||{})) if (/^[\w-]{1,60}$/.test(id) && okPhoto(v)) { try { await putPhoto(id,v); } catch(e){ return toast('Some photos did not fit.'); } }
+}
+
+/* ---------- backup, restore, and bringing money over from the old planner ---------- */
+const PREV = LS+'.prev', OLD_KEY = 'planner2027.v2';
+const LISTS = ['wallets','txns','bills','goals','debts','owed'];
+const SETTINGS = ['name','cur','income','cycle','payDom','period','budgets','order','range'];
+
+/* Remember when each record changed or was deleted, so two copies can be joined later. */
+function stamp(beforeJSON){
+  const b = JSON.parse(beforeJSON);
+  if (b.demo || S.demo) return;
+  const now = Date.now(); S.dead = S.dead || {};
+  for (const k of LISTS){
+    const old = new Map((b[k]||[]).map(x=>[x.id,JSON.stringify(x)]));
+    for (const x of S[k]||[]){ if (old.get(x.id)!==JSON.stringify(x)) x.u = now; old.delete(x.id); delete S.dead[x.id]; }
+    for (const id of old.keys()) S.dead[id] = now;
+  }
+  if (SETTINGS.some(k=>JSON.stringify(b[k])!==JSON.stringify(S[k]))) S.touched = now;
+}
+
+/* ---------- never trust a file: keep only well formed values ---------- */
+const okNum = (v,d=0) => typeof v==='number' && isFinite(v) && Math.abs(v)<1e13 ? v : d;
+const okDate = (v,d) => /^\d{4}-\d\d-\d\d$/.test(v) && !isNaN(Date.parse(v)) ? v : d;
+const okStr = (v,d='',n=80) => typeof v==='string' && v.trim() ? v.trim().slice(0,n) : d;
+/* a strange id is swapped for one made from it, so importing twice still finds the same record */
+const hash = s => { let h=2166136261; for (const c of String(s)) h = Math.imul(h^c.charCodeAt(0),16777619)>>>0; return h.toString(36); };
+const okId = v => typeof v==='string' && /^[\w-]{1,60}$/.test(v) && !['__proto__','constructor','prototype'].includes(v) ? v : v ? 'x'+hash(v) : uid();
+const okCat = v => { const s = okStr(v,'Other',30).replace(/[<>"'&]/g,''); return ['__proto__','constructor','prototype'].includes(s)||!s ? 'Other' : s; };
+const rows = v => Array.isArray(v) ? v.filter(x=>x && typeof x==='object').slice(0,50000) : [];
+function clean(o){
+  const t = today(), u = x => x.u ? {u:okNum(x.u)} : {};
+  const budgets = {}; for (const [k,v] of Object.entries(o.budgets||{})) if (okCat(k)!=='Other') budgets[okCat(k)] = Math.max(0,okNum(v));
+  const start = okDate(o.period?.start,t);
+  return {
+    schemaVersion:SCHEMA, name:okStr(o.name,'Me',40), cur:o.cur==='USD'?'USD':'IDR', demo:!!o.demo, theme:o.theme==='dark'?'dark':'light',
+    range:o.range==='week'?'week':'period', cycle:['week','2week'].includes(o.cycle)?o.cycle:'month', order:o.order==='rate'?'rate':'small',
+    payDom:Math.min(31,Math.max(1,okNum(o.payDom,1))), period:{start, payday:okDate(o.period?.payday,addDays(start,30))}, income:Math.max(0,okNum(o.income)),
+    touched:okNum(o.touched), lastBackup:okDate(o.lastBackup,''), budgets,
+    wallets:rows(o.wallets).map(w=>({id:okId(w.id),n:okStr(w.n,'Wallet',40),open:okNum(w.open),...(w.kind?{kind:okStr(w.kind,'',20)}:{}),...u(w)})),
+    txns:rows(o.txns).filter(x=>okDate(x.d,null) && okNum(x.amt,-1)>=0).map(x=>({id:okId(x.id), n:okStr(x.n,'Payment',120), amt:x.amt, cat:okCat(x.cat),
+      kind:['spend','bill','goal','debt','transfer','other'].includes(x.kind)?x.kind:'spend', wallet:okId(x.wallet||'bank'), d:x.d, at:okNum(x.at), in:x.in?1:0,
+      ...(x.to?{to:okId(x.to)}:{}), ...(x.fee?{fee:okNum(x.fee)}:{}), ...(x.ref?{ref:okId(x.ref)}:{}), ...(okDate(x.prevDue,null)?{prevDue:x.prevDue}:{}), ...(x.icon?{icon:okCat(x.icon)}:{}), ...(x.photo?{photo:1}:{}), ...u(x)})),
+    bills:rows(o.bills).filter(b=>okDate(b.due,null)).map(b=>({id:okId(b.id),n:okStr(b.n,'Bill'),amt:Math.max(0,okNum(b.amt)),due:b.due,
+      repeat:['week','month','days','once'].includes(b.repeat)?b.repeat:'month', dom:okNum(b.dom,day(b.due).getDate()), ...(b.every?{every:okNum(b.every,30)}:{}), ...(b.done?{done:1}:{}), icon:okCat(b.icon||'bolt'), ...u(b)})),
+    goals:rows(o.goals).map(g=>({id:okId(g.id),n:okStr(g.n,'Goal'),art:hasArt(g.art)?g.art:'other', ...(g.art==='photo'&&okPhoto(g.photo)?{photo:g.photo}:{}),saved:Math.max(0,okNum(g.saved)),target:Math.max(0,okNum(g.target)),per:Math.max(0,okNum(g.per)),...u(g)})),
+    debts:rows(o.debts).map(d=>({id:okId(d.id),n:okStr(d.n,'Debt'),left:Math.max(0,okNum(d.left)),total:Math.max(0,okNum(d.total)),rate:Math.max(0,okNum(d.rate)),per:Math.max(0,okNum(d.per)),icon:okCat(d.icon||'card'),...u(d)})),
+    owed:rows(o.owed).map(q=>({id:okId(q.id),who:okStr(q.who,'Friend',40),amt:Math.max(0,okNum(q.amt)),paid:Math.max(0,okNum(q.paid)),note:okStr(q.note,'',120),d:okDate(q.d,t),...u(q)})),
+    history:rows(o.history).filter(h=>/^\d{4}-\d\d$/.test(h.m)).map(h=>({m:h.m,in:okNum(h.in),bills:okNum(h.bills),spend:okNum(h.spend),...(h.sample?{sample:true}:{})})),
+    dead:Object.fromEntries(Object.entries(o.dead||{}).filter(([k,v])=>/^[\w-]{1,60}$/.test(k)&&k!=='__proto__'&&typeof v==='number'))
+  };
+}
+
+/* join a backup into what is here: nothing is lost, newest change wins */
+function merge(mine, file){
+  if (mine.demo) return file;
+  const dead = {...mine.dead}; for (const [id,t] of Object.entries(file.dead||{})) dead[id] = Math.max(dead[id]||0,t);
+  const newer = (file.touched||0) > (mine.touched||0) ? file : mine;
+  const out = {...mine, ...Object.fromEntries(SETTINGS.map(k=>[k,newer[k]])), touched:newer.touched, dead};
+  const alive = x => !(dead[x.id] >= (x.u||0) && x.id in dead);
+  const picked = {};
+  for (const k of LISTS){
+    const m = new Map((mine[k]||[]).map(x=>[x.id,x]));
+    for (const x of file[k]||[]){ const y = m.get(x.id); if (!y || (x.u||0)>(y.u||0)) { m.set(x.id,x); if (y) picked[k+x.id]='file'; } else picked[k+x.id]='mine'; }
+    out[k] = [...m.values()].filter(alive).map(x=>({...x}));
+  }
+  /* the same bill paid on both copies counts once */
+  const seen = new Set();
+  out.txns = out.txns.filter(x=>{ if (x.kind!=='bill' || !x.prevDue) return true; const key=x.ref+x.prevDue; if (seen.has(key)) return false; seen.add(key); return true; });
+  /* goals and debts changed on both sides: add the payments the kept side had not seen */
+  const ids = s => new Set(s.txns.map(x=>x.id)), have = {mine:ids(mine), file:ids(file)};
+  for (const [k,kind] of [['goals','goal'],['debts','debt'],['owed','other']]) for (const r of out[k]){
+    const side = picked[k+r.id]; if (!side) continue;
+    const extra = sum(out.txns.filter(x=>x.kind===kind && x.ref===r.id && !have[side].has(x.id) && (k!=='owed'||x.in)), x=>x.amt);
+    if (k==='owed') r.paid += extra; else if (kind==='goal') r.saved += extra; else r.left = Math.max(0,r.left-extra);
+  }
+  for (const x of out.txns) for (const id of [x.wallet, x.to]) if (id && !out.wallets.some(w=>w.id===id)) {
+    const w = [...(mine.wallets||[]), ...(file.wallets||[])].find(w=>w.id===id); if (w) { out.wallets.push({...w}); delete out.dead[id]; }
+  }
+  const hist = new Map((mine.history||[]).filter(h=>!h.sample).map(h=>[h.m,h]));
+  (file.history||[]).forEach(h=>{ if (!h.sample && !hist.has(h.m)) hist.set(h.m,h); });
+  out.history = [...hist.values()].sort((a,b)=>a.m<b.m?-1:1);
+  return out;
+}
+
+/* ---------- money from the old Planner 2027 ---------- */
+const emptyState = () => ({schemaVersion:SCHEMA,name:S.name,cur:'IDR',demo:false,theme:S.theme||'light',range:'period',cycle:'month',order:'small',payDom:1,
+  period:{start:today(),payday:addMonth(today())},income:0,budgets:{},wallets:[],txns:[],bills:[],goals:[],debts:[],owed:[],history:[],dead:{}});
+function readOld(o){
+  const state = o?.app==='planner2027' ? o.state : o?.app==='planner2027-sync' ? o.payload : o;
+  const m = state?.money;
+  return m && Array.isArray(m.txns) ? {m, name:state.name} : null;
+}
+function fromOld({m,name}, mine){
+  const out = mine.demo ? emptyState() : JSON.parse(JSON.stringify(mine));
+  out.owed = out.owed||[]; out.dead = out.dead||{};
+  const W = rows(m.wallets).length ? rows(m.wallets) : [{id:'bank',n:'Bank',open:0}];
+  const first = okId(W[0].id), wid = id => W.some(w=>w.id===id) ? okId(id) : first;
+  const byName = n => W.find(w=>w.n===n);
+  const moves = rows(m.transfers), txs = rows(m.txns).filter(t=>okDate(t.d,null) && okNum(+t.amt,-1)>=0);
+  /* work out each old wallet's balance the same way the old planner did */
+  const net = w => okNum(+w.open) + sum(txs.filter(t=>wid(t.acc)===okId(w.id)), t=>t.in?+t.amt:-t.amt)
+    + sum(moves, t=>(t.to===w.n?okNum(+t.amt):0) - (t.from===w.n?okNum(+t.amt):0));
+  const total = okNum(+m.opening) + sum(txs, t=>t.in?+t.amt:-t.amt);
+  const jars = rows(m.jars), saved = sum(jars, j=>Math.max(0,okNum(+j.saved)));
+  const balance = W.map((w,i)=> i===0 ? total - sum(W.slice(1),net) - saved : net(w));   // jar money is set aside here
+
+  const paidBy = new Map(); rows(m.bills).forEach(q=>rows(q.hist).forEach(h=>paidBy.set(h.tx,{ref:okId(q.id),prevDue:okDate(h.due,null)})));
+  const cat = c => okCat(c==='Rent & utilities'?'Home':c);
+  const idOf = new Map(), walletFor = w => idOf.get(okId(w)) || okId(w);
+  W.forEach(w=>{ const same = out.wallets.find(x=>x.n.toLowerCase()===okStr(w.n,'Wallet',40).toLowerCase()); if (same) idOf.set(okId(w.id), same.id); });
+
+  const added = {txns:0,bills:0,goals:0,debts:0,owed:0};
+  const push = (k,r) => { if (out[k].some(x=>x.id===r.id) || out.dead[r.id]) return; out[k].push(r); added[k]++; };
+  const before = new Set(out.txns.map(x=>x.id));
+  txs.forEach((t,i)=>{ const paid = paidBy.get(t.id), neutral = t.kind==='adjust' || t.kind==='lend';
+    push('txns',{id:okId(t.id), n:okStr(t.note,cat(t.cat),120), amt:+t.amt, cat:paid?'Bills':cat(t.cat), kind:paid?'bill':neutral?'other':'spend',
+      wallet:walletFor(wid(t.acc)), d:t.d, at:okNum(t.updatedAt,i), in:t.in?1:0, ...(paid||{})}); });
+  moves.forEach((t,i)=>{ const a=byName(t.from), b=byName(t.to); if (!a||!b||!okDate(t.d,null)) return;
+    push('txns',{id:okId(t.id), n:okStr(t.note,'Transfer'), amt:Math.max(0,okNum(+t.amt)), cat:'Transfer', kind:'transfer', wallet:walletFor(a.id), to:walletFor(b.id), d:t.d, at:i, in:0}); });
+
+  /* wallets you already have keep their balance; new ones arrive with the old balance */
+  const flowFor = id => sum(out.txns.filter(x=>!before.has(x.id) && x.d<=today()), x=> x.kind==='transfer' ? (x.to===id?x.amt:0)-(x.wallet===id?x.amt:0) : x.wallet===id ? (x.in?x.amt:-x.amt) : 0);
+  W.forEach((w,i)=>{ const id = walletFor(w.id), same = out.wallets.find(x=>x.id===id);
+    if (same) same.open -= flowFor(id);
+    else out.wallets.push({id, n:okStr(w.n,'Wallet',40), open:balance[i]-flowFor(id), ...(w.kind?{kind:okStr(w.kind,'',20)}:{})}); });
+
+  rows(m.bills).forEach(q=>{ const due=okDate(q.due,null); if (!due) return;
+    push('bills',{id:okId(q.id), n:okStr(q.n,'Bill'), amt:Math.max(0,okNum(+q.amt)), due, repeat:'month', dom:okNum(+q.day,day(due).getDate()), icon:/kos|rent|sewa/i.test(q.n)?'Home':/spotify|music/i.test(q.n)?'music':/data|wifi|internet|pulsa/i.test(q.n)?'wifi':'bolt'}); });
+  jars.forEach(j=>push('goals',{id:okId(j.id), n:okStr(j.n,'Goal'), art:'other', saved:Math.max(0,okNum(+j.saved)), target:Math.max(0,okNum(+j.goal)), per:0}));
+  rows(m.debts).forEach(q=>{ const amt=Math.max(0,okNum(+q.amt)), paid=sum(rows(q.paid),p=>Math.max(0,okNum(+p.amt))), who=okStr(q.who,'Friend',40);
+    if (q.dir==='owed') push('owed',{id:okId(q.id), who, amt, paid:Math.min(amt,paid), note:okStr(q.note,'',120), d:okDate(q.d,today())});
+    else push('debts',{id:okId(q.id), n:who, left:Math.max(0,amt-paid), total:amt, rate:0, per:0, icon:'card'}); });
+
+  for (const [k,v] of Object.entries(m.budget||{})) if (okNum(+v)>0 && cat(k)!=='Other' && !(cat(k) in out.budgets)) out.budgets[cat(k)] = +v;
+  if (mine.demo){
+    out.name = okStr(name==='Maya'?S.name:name, S.name, 40);
+    out.payDom = Math.min(31,Math.max(1,okNum(+m.payDay,1)));
+    let pay = addMonth(today().slice(0,8)+'01', out.payDom); const soon = today().slice(0,8)+String(Math.min(out.payDom,28)).padStart(2,'0');
+    if (soon > today()) pay = soon;
+    out.period = {payday:pay, start:addMonth(pay.slice(0,8)+'01', out.payDom)};
+    out.period.start = iso(new Date(day(pay).getFullYear(), day(pay).getMonth()-1, Math.min(out.payDom,28)));
+    out.income = Math.max(0, ...txs.filter(t=>t.in && /allowance|scholarship|job|freelance/i.test(t.cat)).map(t=>+t.amt));
+  }
+  out.touched = Date.now();
+  return {state:out, added};
+}
+
+/* ---------- putting a new state in place, with a way back ---------- */
+function swapIn(next, msg){
+  const before = JSON.stringify(S);
+  try { localStorage.setItem(PREV, JSON.stringify({at:today(), state:S})); }
+  catch(e){ return toast('Could not keep a safety copy, so nothing was changed.'); }
+  S = next; roll(); save(); UI.only=null; UI.search=''; UI.month=null;
+  $('.mp-coinbox').innerHTML = coinArt((S.name||'M')[0].toUpperCase()); render();
+  toast(msg, () => { S = JSON.parse(before); save(); render(); });
+}
+const prevCopy = () => { try { const p = JSON.parse(localStorage.getItem(PREV)); return p?.state ? p : null; } catch(e){ return null; } };
+const oldInBrowser = () => { try { return readOld(JSON.parse(localStorage.getItem(OLD_KEY))); } catch(e){ return null; } };
+
+function pickFile(then){
+  const i = document.createElement('input'); i.type='file'; i.accept='.json,application/json';
+  i.onchange = async () => { const f = i.files[0]; if (!f) return;
+    if (f.size > 6e7) return toast('That file is too big to be a backup.');
+    let o; try { o = JSON.parse(await f.text()); } catch(e){ return toast('That file is not a backup. Nothing changed.'); }
+    then(o); };
+  i.click();
+}
+const count = (n,w) => `${n} ${w}${n===1?'':'s'}`;
+const summary = s => [count(s.txns.length,'payment'),count(s.bills.length,'bill'),count(s.goals.length,'goal'),count(s.debts.length,'debt')].join(', ');
+
+function restoreFile(o){
+  if (o?.app==='planner2027' || o?.app==='planner2027-sync') return importOld(o);
+  if (o?.app!=='money2027' || !o.state || !mig(o.state)) return toast('This is not a Money Planner backup. Nothing changed.');
+  const file = clean(o.state);
+  if (file.demo && !S.demo) return toast('That file only holds the sample month. Nothing changed.');
+  const note = `Saved ${okDate(String(o.exportedAt).slice(0,10),'') || 'earlier'}. It holds ${summary(file)}.${S.demo?' It replaces the sample month.':''}`;
+  sheet({title:'Restore this backup?', note, save:S.demo?'Restore':'Add to what I have',
+    onSave:()=>{ keepPhotos(o.images); swapIn(merge(S,file), 'Backup restored.'); },
+    extra:S.demo?[]:[{label:'Replace everything',danger:true,fn:()=>{ closeSheet(); keepPhotos(o.images); swapIn(file,'Replaced with the backup.'); }}]});
+}
+function importOld(o){
+  const old = o?.m ? o : readOld(o);
+  if (!old) return toast('No money found in that file. Nothing changed.');
+  const {state,added} = fromOld(old, S);
+  const got = [['txns','payment'],['bills','bill'],['goals','goal'],['debts','debt'],['owed','friend who owes you']].filter(([k])=>added[k])
+    .map(([k,w])=> k==='owed' ? `${added[k]} owed to you` : count(added[k],w)).join(', ');
+  if (!got && !S.demo) return toast('Everything in that file is already here.');
+  sheet({title:'Bring in old money?', save:'Bring it in',
+    note:`Found ${got||'your wallets'}. ${S.demo?'It replaces the sample month.':'It only adds. Wallets you already have keep their balance.'} Money in jars moves out of your wallets into goals.`,
+    onSave:()=>{ swapIn(state, 'Old money is here.'); }});
+}
+
+async function downloadBackup(){
+  S.lastBackup = today(); save();
+  const data = {app:'money2027', version:1, exportedAt:new Date().toISOString(), state:S, images:await photosFor(S)};
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(data)],{type:'application/json'}));
+  a.download = `money-planner-backup-${today()}.json`; document.body.append(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+  render(); toast(S.demo ? 'Saved. This one holds only the sample month.' : 'Backup file saved.');
+}
+
+/* ---------- the More page ---------- */
+const doc = (text, buttons) => `<div class="mp-doc" data-k="doc"><p>${text}</p>${buttons}</div>`;
+const wbtn = (act,label,cls='mp-wbtn') => `<button type="button" class="${cls}" data-act="${act}">${label}</button>`;
+function moreView(){
+  const last = S.lastBackup, ago = last ? diff(last,today()) : null, prev = prevCopy(), here = oldInBrowser();
+  return pageHead(S.demo?'Sample money for now.':last?'Your money is backed up.':'No backup yet.', S.demo?'Try anything.':ago===0?'Nice and safe.':'Back up often.',
+    [last?`Last backup <b>${whenWord(last).toLowerCase()}</b>`:'<b>No</b> backup file yet', `<b>${S.txns.length}</b> payments kept`, 'Saved only on <b>this device</b>'], ['Download backup','backup','download'])
+  + `<div class="mp-quad" data-k="quad">
+    ${card({id:'backup',tone:'blue',span:2,icon:'save',title:'Backup',badge:last?[whenWord(last),ago>7?'warn':'ok']:['Not yet','white'],
+      body:doc('A backup is one file with all your money in it. Keep it in Google Drive, so a lost or cleared phone costs you nothing.',
+        `<div class="mp-btnrow">${wbtn('backup','Download backup')}${wbtn('restore','Restore from a file','mp-gbtn')}</div>`), foot:'Restoring adds to what you have'})}
+    ${card({id:'oldapp',tone:'violet',icon:'table',title:'Old planner',
+      body:doc('Bring your money over from Planner 2027. It keeps a safety copy first.',
+        `${here?wbtn('oldHere','Use the one in this browser'):''}${wbtn('oldFile','Choose old backup',here?'mp-gbtn':'mp-wbtn')}`)})}
+    ${card({id:'safety',tone:'teal',icon:'reset',title:'Safety copy',badge:prev?['Ready','ok']:['Empty','white'],
+      body:doc(prev?`How things were before your last restore or import, ${whenWord(okDate(prev.at,today())).toLowerCase()}.`:'Made by itself before each restore or import.',
+        prev?wbtn('switchBack','Switch back'):'')})}
+    ${owedCard()}${splitCard()}${studentCard()}
+  </div>`;
+}
+const moreActions = {
+  backup: downloadBackup,
+  restore: () => pickFile(restoreFile),
+  oldFile: () => pickFile(importOld),
+  oldHere: () => { const o = oldInBrowser(); if (o) importOld(o); },
+  switchBack: () => { const p = prevCopy(); if (p) swapIn(mig(p.state) ? p.state : S, 'Switched back.'); }
+};
+
 /* ---------- shell, tabs, events, clock ---------- */
 const $ = (s,r=document) => r.querySelector(s);
-const TABS = [['Overview','grid'],['Spending','receipt'],['Budgets','pie'],['Bills','cal'],['Goals','target'],['Debts','card'],['Reports','bars']];
-const VIEWS = {Budgets:budgetsView, Bills:billsView, Goals:goalsView, Debts:debtsView, Spending:spendingView, Reports:reportsView};
+const TABS = [['Overview','grid'],['Spending','receipt'],['Budgets','pie'],['Bills','cal'],['Goals','target'],['Debts','card'],['Reports','bars'],['More','more']];
+const VIEWS = {Budgets:budgetsView, Bills:billsView, Goals:goalsView, Debts:debtsView, Spending:spendingView, Reports:reportsView, More:()=>moreView()};
 let main;
 const tabFromHash = () => TABS.map(t=>t[0]).find(n => n.toLowerCase()===location.hash.slice(1)) || 'Overview';
 
 function shell(){
   document.body.insertAdjacentHTML('beforeend', `<div class="mp-bg" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
   <nav class="mp-rail" data-box="rail" aria-label="Money Planner"><span class="mp-coinbox">${coinArt((S.name||'M')[0].toUpperCase())}</span>
-    <div class="mp-nav">${TABS.map(([n,i])=>`<button type="button" data-act="go" data-v="${n}" class="${n==='Debts'||n==='Reports'?'wide':''}">${ic(i)}<span>${n}</span></button>`).join('')}
+    <div class="mp-nav">${TABS.filter(t=>!(REF&&t[0]==='More')).map(([n,i])=>`<button type="button" data-act="go" data-v="${n}" class="${['Debts','Reports','More'].includes(n)?'wide':''}">${ic(i)}<span>${n}</span></button>`).join('')}
       <button type="button" class="mp-mobmore" data-act="more">${ic('more')}<span>More</span></button></div>
-    <div class="mp-railfoot"><button type="button" data-act="soon-Dark mode" aria-label="Dark mode">${ic('moon')}</button><button type="button" data-act="reset" aria-label="Reset the sample month">${ic('reset')}</button></div>
+    <div class="mp-railfoot"><button type="button" data-act="theme" aria-label="Dark mode">${ic('moon')}</button><button type="button" data-act="reset" aria-label="Reset the sample month">${ic('reset')}</button></div>
   </nav>
   <main class="mp-main" id="mp-main"></main>`);
   main = $('#mp-main');
 }
 
 let lastW = 457;
+function paintTheme(){
+  const dark = !REF && S.theme==='dark';
+  document.documentElement.dataset.theme = dark?'dark':'light';
+  $('meta[name=theme-color]')?.setAttribute('content', dark?'#141033':'#b9dbf0');
+  const b = $('[data-act=theme]'); if (b) { b.innerHTML = ic(dark?'sun':'moon'); b.setAttribute('aria-label', dark?'Light mode':'Dark mode'); b.setAttribute('aria-pressed', dark); }
+}
 function render(){
+  paintTheme();
   document.body.classList.toggle('idr', isIDR());
   GRID = Math.min(main.clientWidth||1169, 1600) - parseFloat(getComputedStyle(main).paddingRight) - (colsNow()===1 ? parseFloat(getComputedStyle(main).paddingLeft) : 0);
   const next = document.createElement('main');
@@ -1952,7 +2712,7 @@ function enter(){
 }
 function go(tab, push=true){
   if (tab===UI.tab) return window.scrollTo({top:0,behavior:calm()?'auto':'smooth'});
-  UI.tab = tab; UI.hover=null; UI.wallets=false; counts.clear();
+  UI.tab = tab; UI.hover=null; UI.wallets=false; UI.from=null; counts.clear();
   if (push) history.pushState(null,'', tab==='Overview' ? location.pathname+location.search : '#'+tab.toLowerCase());
   main.innerHTML=''; window.scrollTo(0,0); enter(); render();
 }
@@ -1960,8 +2720,8 @@ function go(tab, push=true){
 /* every change goes through here, so it can be undone */
 function change(fn, msg){
   const before = JSON.stringify(S);
-  fn(); save(); render();
-  if (msg) toast(msg, () => { S = JSON.parse(before); save(); render(); });
+  fn(); stamp(before); save(); render();
+  if (msg) toast(msg, () => { const now=JSON.stringify(S); S = JSON.parse(before); stamp(now); save(); render(); });
   if (saveBlocked) toast("Your browser is not saving. Changes will be lost on reload.");
 }
 
@@ -1971,19 +2731,28 @@ function preview(){
   const el = q(); if (!el) return [];
   const text = el.value.trim(), pop = $('#mp-pop'), out = $('#mp-prev');
   pop?.classList.toggle('on', !!text);
-  if (!text) { UI.pick=null; UI.typed=0; const l=$('#mp-live'); if (l) l.innerHTML=dots(0,230); if (out) out.innerHTML=''; paintPick(null); return []; }
+  if (!text) { UI.pick=null; UI.from=null; UI.typed=0; const l=$('#mp-live'); if (l) l.innerHTML=dots(0,230); if (out) out.innerHTML=''; paintPick(null); return []; }
   const list = parse(text);
   const live = $('#mp-live'); if (live) { UI.typed = sum(list.filter(e=>e.kind==='spend'&&!e.in),e=>e.amt||0); live.innerHTML = dots(UI.typed,230); }
   if (UI.pick) list.forEach(e => { if (e.kind==='spend' && !e.in && (list.length===1 || e.cat==='Other')) e.cat = UI.pick; });
+  if (UI.from && S.wallets.some(w=>w.id===UI.from)) list.forEach(e => { if (e.kind==='spend' && (list.length===1 || !e.said)) e.wallet = UI.from; });
+  paintFrom(list);
   const sel = UI.pick || (list.length && !list[list.length-1].in ? list[list.length-1].cat : null);
   paintPick(sel);
-  const wn = id => S.wallets.find(w=>w.id===id)?.n || id;
+  const wn = id => walletName(id) + (String(id).startsWith('new:') ? ' (new wallet)' : '');
   if (out) out.innerHTML = list.map(e => e.err && !e.amt ? `<span>${esc(e.err)}</span>` : e.kind==='transfer'
     ? `<span><b>${money(e.amt)}</b> ${e.err?esc(e.err):`from ${esc(wn(e.wallet))} to ${esc(wn(e.to))}`}</span>`
-    : `<span><b>${esc(e.n)}</b> · <b>${e.in?'+':''}${money(e.amt)}</b> · ${esc(e.cat)}${e.wallet!=='bank'?' · '+esc(wn(e.wallet)):''}${e.d!==today()?' · '+whenWord(e.d):''}${e.warn.length?' · '+esc(e.warn[0]):''}</span>`).join('');
+    : `<span><b>${esc(e.n)}</b> · <b>${e.in?'+':''}${money(e.amt)}</b> · ${esc(e.cat)} · ${esc(wn(e.wallet))}${e.d!==today()?' · '+whenWord(e.d):''}${e.warn.length?' · '+esc(e.warn[0]):''}</span>`).join('');
   return list;
 }
 const paintPick = sel => document.querySelectorAll('[data-act=pick]').forEach(b => b.setAttribute('aria-pressed', b.dataset.v===sel));
+function paintFrom(list){
+  const box = $('#mp-from'); if (!box) return;
+  const sig = S.wallets.map(w=>w.id+w.n).join('|');
+  if (box.dataset.sig!==sig) { box.dataset.sig = sig; box.innerHTML = '<span>Paid from</span>'+S.wallets.map(w=>`<button type="button" class="mp-from" data-act="from" data-v="${esc(w.id)}">${walletTile(w)}${esc(w.n)}</button>`).join(''); }
+  const last = list[list.length-1], on = last?.kind==='spend' ? last.wallet : UI.from;
+  box.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v===on));
+}
 function addEntries(){
   const list = preview();
   const bad = !list.length ? 'Type what you spent, like '+(isIDR()?'kopi 18k':'coffee 4.50') : list.find(e=>e.err)?.err;
@@ -1994,8 +2763,12 @@ function addEntries(){
   const share = k => S.budgets[k] ? (calc().byCat[k]||0)/S.budgets[k] : 0;
   const before = Object.fromEntries(cats().map(k=>[k,share(k)]));
   const src = mid(q()), one = list.find(e=>e.kind==='spend'&&!e.in);
-  q().value=''; UI.pick=null;
-  change(() => list.forEach(e => S.txns.push({id:uid(), n:e.n, amt:e.amt, cat:e.cat, kind:e.kind, wallet:e.wallet, to:e.to, in:e.in||0, d:e.d, at:Date.now()+Math.random()})), msg);
+  q().value=''; UI.pick=null; UI.from=null;
+  const fresh = [...new Set(list.flatMap(e=>[e.wallet,e.to]).filter(x=>String(x).startsWith('new:')))];
+  change(() => {
+    const made = Object.fromEntries(fresh.map(x=>[x, newWallet(x.slice(4))]));
+    list.forEach(e => S.txns.push({id:uid(), n:e.n, amt:e.amt, cat:e.cat, kind:e.kind, wallet:made[e.wallet]||e.wallet, ...(e.to?{to:made[e.to]||e.to}:{}), in:e.in||0, d:e.d, at:Date.now()+Math.random()}));
+  }, fresh.length ? `${fresh.map(x=>x.slice(4)).join(' and ')} wallet${fresh.length>1?'s':''} made. ${msg}` : msg);
   preview();
   /* warn when a budget passes 80% or 100% */
   const hot = cats().find(k => (before[k]<1 && share(k)>=1) || (before[k]<.8 && share(k)>=.8));
@@ -2007,17 +2780,18 @@ function addEntries(){
 
 /* ---------- actions ---------- */
 const ACT = {
+  theme: () => { S.theme = S.theme==='dark'?'light':'dark'; save(); paintTheme(); },
   go: v => go(v),
   tick: v => { UI.tick = +v; render(); },
   next: () => { if (matchMedia('(pointer:coarse)').matches) { UI.tick++; render(); } },
   range: v => change(()=>S.range=v),
   pick: v => { UI.pick = UI.pick===v?null:v; if (q()?.value) preview(); else paintPick(UI.pick); q()?.focus(); },
-  wallets: () => { UI.wallets = !UI.wallets; render(); },
+  from: v => { UI.from = v; preview(); q()?.focus(); },
   reset: () => {
     if (!S.demo) return toast('Reset only clears the sample month. Your money is safe.');
     change(() => { S = sample(REF?'USD':'IDR'); }, 'Sample month reset.');
   },
-  more: () => sheet({title:'More', save:'Close', extra:['Debts','Reports'].map(n=>({label:n,fn:()=>{ closeSheet(); go(n); }}))}),
+  more: () => sheet({title:'More', save:'Close', extra:[...['Debts','Reports','More'].map(n=>({label:n==='More'?'Backup':n,fn:()=>{ closeSheet(); go(n); }})), {label:S.theme==='dark'?'Light mode':'Dark mode',fn:()=>{ closeSheet(); ACT.theme(); }}]}),
   start: () => sheet({title:'Use my money', note:'This removes the sample month and starts a clean one. Type what you have now.', save:'Start',
     fields:[{k:'name',label:'Your name',value:S.name,missing:'Add your name'},
       {k:'bank',label:'In the bank now',type:'money',zero:true,hint:'1,5jt'},{k:'cash',label:'Cash now',type:'money',zero:true,optional:true,hint:'50k'},{k:'ewallet',label:'E-wallet now',type:'money',zero:true,optional:true,hint:'100k'},
@@ -2027,11 +2801,11 @@ const ACT = {
     onSave:v=>{ if (v.payday<=today()) return {payday:'Pick a day after today'};
       const share={Food:.3,Transport:.1,Home:.1,Fun:.1,Gifts:.05,Clothes:.05};
       change(()=>{ S={schemaVersion:SCHEMA,name:v.name,cur:'IDR',demo:false,theme:'light',range:'period',cycle:v.cycle,order:'small',payDom:day(v.payday).getDate(),
-        period:{start:today(),payday:v.payday},income:v.income,history:[],txns:[],bills:[],goals:[],debts:[],
-        wallets:[{id:'bank',n:'Bank',open:v.bank},{id:'cash',n:'Cash',open:v.cash},{id:'ewallet',n:'E-wallet',open:v.ewallet}],
+        period:{start:today(),payday:v.payday},income:v.income,history:[],txns:[],bills:[],goals:[],debts:[],owed:[],dead:{},
+        wallets:[{id:'bank',n:'Bank',kind:'bank',open:v.bank},{id:'cash',n:'Cash',kind:'cash',open:v.cash},{id:'ewallet',n:'E-wallet',kind:'ewallet',open:v.ewallet}],
         budgets:Object.fromEntries(Object.entries(share).map(([k,f])=>[k,Math.round(v.income*f/1000)*1000]))}; }, 'Your own money, ready.');
       $('.mp-coinbox').innerHTML = coinArt(v.name[0].toUpperCase()); }}),
-  ...budgetActions, ...billActions, ...goalActions, ...debtActions, ...spendActions, ...reportActions
+  ...budgetActions, ...billActions, ...goalActions, ...debtActions, ...spendActions, ...reportActions, ...moreActions, ...friendActions, ...walletActions
 };
 
 function events(){
@@ -2107,6 +2881,7 @@ function refAfter(){
   putInGoal(S.goals[2], 20);
 }
 
+artDefs();
 S = load(); if (REF && QS.has('after')) refAfter(); roll();
 UI.tab = tabFromHash(); shell(); render(); save(); events();
 if (!REF) {
